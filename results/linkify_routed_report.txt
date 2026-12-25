@@ -1,0 +1,51 @@
+======================================================================
+LINKIFY-IT ROUTED URL EXTRACTION EVALUATION
+======================================================================
+
+Configuration:
+  Linkify-it defaults unchanged
+  mailto: matches routed to email candidates
+  All other matches routed to URL candidates
+  Original message substrings used
+  Exact, case-sensitive set comparison
+
+Total messages: 1050
+Expected URLs: 938
+Extracted URLs: 887
+Email candidates extracted: 4
+Messages with email candidates: 4
+
+URL-LEVEL METRICS
+----------------------------------------------------------------------
+True Positives: 846
+False Positives: 41
+False Negatives: 92
+Precision: 0.9538 (95.38%)
+Recall: 0.9019 (90.19%)
+F1 Score: 0.9271 (92.71%)
+
+MESSAGE-LEVEL METRICS
+----------------------------------------------------------------------
+Exact matches: 940/1050
+Incorrect messages: 110
+Exact-match accuracy: 89.52%
+
+NEGATIVE MESSAGE METRICS
+----------------------------------------------------------------------
+Messages without expected URLs: 120
+Negative messages with extracted URLs: 1
+Negative false-positive rate: 0.83%
+
+MULTI-URL METRICS
+----------------------------------------------------------------------
+Messages with multiple expected URLs: 7
+Completely correct: 7/7
+Multi-URL exact-match accuracy: 100.00%
+
+INCORRECT EXTRACTION SUMMARY
+----------------------------------------------------------------------
+Messages with URL errors: 110
+Total URL false positives: 41
+Total URL false negatives: 92
+
+======================================================================
