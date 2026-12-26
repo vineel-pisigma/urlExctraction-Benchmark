@@ -9,26 +9,26 @@ Configuration:
   Original message substrings used
   Exact, case-sensitive set comparison
 
-Total messages: 1050
-Expected URLs: 938
-Extracted URLs: 887
+Total messages: 1049
+Expected URLs: 937
+Extracted URLs: 885
 Email candidates extracted: 4
 Messages with email candidates: 4
 
 URL-LEVEL METRICS
 ----------------------------------------------------------------------
-True Positives: 846
-False Positives: 41
-False Negatives: 92
-Precision: 0.9538 (95.38%)
-Recall: 0.9019 (90.19%)
-F1 Score: 0.9271 (92.71%)
+True Positives: 861
+False Positives: 24
+False Negatives: 76
+Precision: 0.9729 (97.29%)
+Recall: 0.9189 (91.89%)
+F1 Score: 0.9451 (94.51%)
 
 MESSAGE-LEVEL METRICS
 ----------------------------------------------------------------------
-Exact matches: 940/1050
-Incorrect messages: 110
-Exact-match accuracy: 89.52%
+Exact matches: 954/1049
+Incorrect messages: 95
+Exact-match accuracy: 90.94%
 
 NEGATIVE MESSAGE METRICS
 ----------------------------------------------------------------------
@@ -44,8 +44,8 @@ Multi-URL exact-match accuracy: 100.00%
 
 INCORRECT EXTRACTION SUMMARY
 ----------------------------------------------------------------------
-Messages with URL errors: 110
-Total URL false positives: 41
-Total URL false negatives: 92
+Messages with URL errors: 95
+Total URL false positives: 24
+Total URL false negatives: 76
 
 ======================================================================

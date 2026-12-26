@@ -1,0 +1,53 @@
+======================================================================
+LINKIFY-IT IANA TLD URL EXTRACTION EVALUATION
+======================================================================
+
+Configuration:
+  IANA TLD entries loaded: 1435
+  Existing Linkify-it TLDs retained
+  IANA TLDs added using keep_old=True
+  mailto: matches routed to email candidates
+  All other matches routed to URL candidates
+  Original message substrings used
+  Exact, case-sensitive set comparison
+
+Total messages: 1049
+Expected URLs: 937
+Extracted URLs: 925
+Email candidates extracted: 4
+Messages with email candidates: 4
+
+URL-LEVEL METRICS
+----------------------------------------------------------------------
+True Positives: 892
+False Positives: 33
+False Negatives: 45
+Precision: 0.9643 (96.43%)
+Recall: 0.9520 (95.20%)
+F1 Score: 0.9581 (95.81%)
+
+MESSAGE-LEVEL METRICS
+----------------------------------------------------------------------
+Exact matches: 978/1049
+Incorrect messages: 71
+Exact-match accuracy: 93.23%
+
+NEGATIVE MESSAGE METRICS
+----------------------------------------------------------------------
+Messages without expected URLs: 120
+Negative messages with extracted URLs: 1
+Negative false-positive rate: 0.83%
+
+MULTI-URL METRICS
+----------------------------------------------------------------------
+Messages with multiple expected URLs: 7
+Completely correct: 7/7
+Multi-URL exact-match accuracy: 100.00%
+
+INCORRECT EXTRACTION SUMMARY
+----------------------------------------------------------------------
+Messages with URL errors: 71
+Total URL false positives: 33
+Total URL false negatives: 45
+
+======================================================================

@@ -6,29 +6,29 @@ Matching method: Exact, case-sensitive URL string matching
 ==========================================================================================
 1. DATASET SUMMARY
 ==========================================================================================
-Total messages evaluated : 1050
-URL_PRESENT messages     : 930
+Total messages evaluated : 1049
+URL_PRESENT messages     : 929
 NO_URL messages          : 120
-Expected URL occurrences: 938
-Extracted URL occurrences: 898
+Expected URL occurrences: 937
+Extracted URL occurrences: 896
 
 ==========================================================================================
 2. URL-LEVEL EVALUATION
 ==========================================================================================
-True Positives  (TP): 802
-False Positives (FP): 96
-False Negatives (FN): 136
+True Positives  (TP): 812
+False Positives (FP): 84
+False Negatives (FN): 125
 
-Precision: 0.8931 (89.31%)
-Recall   : 0.8550 (85.50%)
-F1 Score : 0.8736 (87.36%)
+Precision: 0.9062 (90.62%)
+Recall   : 0.8666 (86.66%)
+F1 Score : 0.8860 (88.60%)
 
 ==========================================================================================
 3. MESSAGE-LEVEL EVALUATION
 ==========================================================================================
-Exact-match messages: 877 / 1050
-Incorrect messages  : 173 / 1050
-Exact-match accuracy: 83.52%
+Exact-match messages: 884 / 1049
+Incorrect messages  : 165 / 1049
+Exact-match accuracy: 84.27%
 
 ==========================================================================================
 4. NEGATIVE MESSAGE EVALUATION
@@ -47,7 +47,7 @@ Multi-URL exact-match accuracy: 85.71%
 ==========================================================================================
 6. INCORRECT EXTRACTIONS
 ==========================================================================================
-Total messages with extraction errors: 173
+Total messages with extraction errors: 165
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0003
@@ -94,29 +94,6 @@ None
 
 FALSE NEGATIVES (MISSED URLS):
     - lksr.link/9pvvbF
-
-------------------------------------------------------------------------------------------
-Sample ID : SMISH-0008
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  1 of 2 FRM:japho-Fe d3x.Ne.ws - MSG: Unsuccessful package from 1 April owed to you. Kindly assume ownership and confirm for delivery. (Con't) 2 of 2 https://wwj4w-fedex.us/jWXHwj?47965169(End) O?
-
-EXPECTED URLS:
-    - https://wwj4w-fedex.us/jWXHwj?47965169
-
-EXTRACTED URLS:
-    - https://wwj4w-fedex.us/jWXHwj?47965169(End)
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - https://wwj4w-fedex.us/jWXHwj?47965169(End)
-
-FALSE NEGATIVES (MISSED URLS):
-    - https://wwj4w-fedex.us/jWXHwj?47965169
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0030
@@ -543,27 +520,26 @@ None
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0118
 Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
+Error type: FALSE_POSITIVE
 
 MESSAGE:
-  Unusual Activity : We've locked your Amazon account due to unusual activity. New Login from : Mozilla Firefox 8.7 [ 45.71.144.113 - Russia ] Our system has locked your Amazon account for security reasons. To unlock your Amazon account, please verify your identity below: https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60 9593c985923dadb61fe you do not verify your identity If before 24 hours, your Amazon account will be terminated.
+  Unusual Activity : We've locked your Amazon account due to unusual activity. New Login from : Mozilla Firefox 8.7 [ 45.71.144.113 - Russia ] Our system has locked your Amazon account for security reasons. To unlock your Amazon account, please verify your identity below: https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f609593c985923dadb61fe you do not verify your identity If before 24 hours, your Amazon account will be terminated.
 
 EXPECTED URLS:
-    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60 9593c985923dadb61fe
+    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f609593c985923dadb61fe
 
 EXTRACTED URLS:
     - 45.71.144.113
-    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60
+    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f609593c985923dadb61fe
 
 CORRECT EXTRACTIONS:
-None
+    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f609593c985923dadb61fe
 
 FALSE POSITIVES (WRONG EXTRACTIONS):
     - 45.71.144.113
-    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60
 
 FALSE NEGATIVES (MISSED URLS):
-    - https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60 9593c985923dadb61fe
+None
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0131
@@ -1054,31 +1030,6 @@ FALSE NEGATIVES (MISSED URLS):
     - Oprahstoday.com
 
 ------------------------------------------------------------------------------------------
-Sample ID : SMISH-0228
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  NETFLIX REMINDER. Frm:Neftlix MSG: We couldn't process the October NETFLIX monthly payment, and the account is under temporary locked, Kindly update your billing information at: http://www.web.billing problem3868.b3k5h.com to regain full access to your account and avoid any restrictions. NET-58259957 Stop.SMS rates may apply October-membership.
-
-EXPECTED URLS:
-    - http://www.web.billing problem3868.b3k5h.com
-
-EXTRACTED URLS:
-    - http://www.web.billing
-    - problem3868.b3k5h.com
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - http://www.web.billing
-    - problem3868.b3k5h.com
-
-FALSE NEGATIVES (MISSED URLS):
-    - http://www.web.billing problem3868.b3k5h.com
-
-------------------------------------------------------------------------------------------
 Sample ID : SMISH-0229
 Label     : URL_PRESENT
 Error type: FALSE_NEGATIVE
@@ -1545,29 +1496,6 @@ FALSE NEGATIVES (MISSED URLS):
 None
 
 ------------------------------------------------------------------------------------------
-Sample ID : SMISH-0324
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  <Subject: Notification : 84781> Due to a problem with your card information, we have disabled your amazon account for your security reasons. To unlock your account please follow link below: https://app.mailingboss.com/index.php/campaigns /63857c6fb397b/track-url/637fa8badd3d6/3143bbe318bdc11cead986a59dae0d6178a579c8 This is only v
-
-EXPECTED URLS:
-    - https://app.mailingboss.com/index.php/campaigns /63857c6fb397b/track-url/637fa8badd3d6/3143bbe318bdc11cead986a59dae0d6178a579c8
-
-EXTRACTED URLS:
-    - https://app.mailingboss.com/index.php/campaigns
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - https://app.mailingboss.com/index.php/campaigns
-
-FALSE NEGATIVES (MISSED URLS):
-    - https://app.mailingboss.com/index.php/campaigns /63857c6fb397b/track-url/637fa8badd3d6/3143bbe318bdc11cead986a59dae0d6178a579c8
-
-------------------------------------------------------------------------------------------
 Sample ID : SMISH-0329
 Label     : URL_PRESENT
 Error type: FALSE_NEGATIVE
@@ -1593,52 +1521,50 @@ FALSE NEGATIVES (MISSED URLS):
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0333
 Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
+Error type: FALSE_POSITIVE
 
 MESSAGE:
-  <Subject: Amazon MSG: 073444> We've locked your Amazon account due to unusual activity. New Login from : [2.202.98.120 - Albania] Browser: Mozilla Firefox To restore your account click link below: https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t 9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604 View all
+  <Subject: Amazon MSG: 073444> We've locked your Amazon account due to unusual activity. New Login from : [2.202.98.120 - Albania] Browser: Mozilla Firefox To restore your account click link below: https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604 View all
 
 EXPECTED URLS:
-    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t 9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
+    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
 
 EXTRACTED URLS:
     - 2.202.98.120
-    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t
+    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
 
 CORRECT EXTRACTIONS:
-None
+    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
 
 FALSE POSITIVES (WRONG EXTRACTIONS):
     - 2.202.98.120
-    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t
 
 FALSE NEGATIVES (MISSED URLS):
-    - https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t 9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
+None
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0335
 Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
+Error type: FALSE_POSITIVE
 
 MESSAGE:
-  <Subject: BOfA Notification: 80168742> We've locked your Bank Of America Account due to unusual activity. New Login from : [254.27.40.179 - Zimbabwe ] Browser: UC Browser To restore your account click link below: https://api.hubapi.com/Ctc /ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6j Nbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2c LYVCHGwQ40KIpqW515nb68m6k r2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+  <Subject: BOfA Notification: 80168742> We've locked your Bank Of America Account due to unusual activity. New Login from : [254.27.40.179 - Zimbabwe ] Browser: UC Browser To restore your account click link below: https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
 
 EXPECTED URLS:
-    - https://api.hubapi.com/Ctc /ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6j Nbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2c LYVCHGwQ40KIpqW515nb68m6k r2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+    - https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
 
 EXTRACTED URLS:
     - 254.27.40.179
-    - https://api.hubapi.com/Ctc
+    - https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
 
 CORRECT EXTRACTIONS:
-None
+    - https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
 
 FALSE POSITIVES (WRONG EXTRACTIONS):
     - 254.27.40.179
-    - https://api.hubapi.com/Ctc
 
 FALSE NEGATIVES (MISSED URLS):
-    - https://api.hubapi.com/Ctc /ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6j Nbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2c LYVCHGwQ40KIpqW515nb68m6k r2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+None
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0338
@@ -1687,29 +1613,6 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
 
 FALSE NEGATIVES (MISSED URLS):
 None
-
-------------------------------------------------------------------------------------------
-Sample ID : SMISH-0343
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  Your EDD (UI online) account needs urgent attention due to some irregular activities. Your account will be restricted if not verified. You are required to kindly click and sign up using your secured link provided below: http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce gR6EsgyEXA1ljmb0YYboEnsGvFXUwAslrbUhofCix4TnfW1c2KvWNSAm4alG30Khf2Rn9NamNMguHpHSQof8T6U3zDECrWiCrpe96umQHD3 P.S Complete the verification process to keep your EDD Debit card active.
-
-EXPECTED URLS:
-    - http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce gR6EsgyEXA1ljmb0YYboEnsGvFXUwAslrbUhofCix4TnfW1c2KvWNSAm4alG30Khf2Rn9NamNMguHpHSQof8T6U3zDECrWiCrpe96umQHD3
-
-EXTRACTED URLS:
-    - http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce
-
-FALSE NEGATIVES (MISSED URLS):
-    - http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce gR6EsgyEXA1ljmb0YYboEnsGvFXUwAslrbUhofCix4TnfW1c2KvWNSAm4alG30Khf2Rn9NamNMguHpHSQof8T6U3zDECrWiCrpe96umQHD3
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0359
@@ -2127,29 +2030,6 @@ FALSE NEGATIVES (MISSED URLS):
     - unusa.id/2u3l
 
 ------------------------------------------------------------------------------------------
-Sample ID : SMISH-0452
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  We regret to inform you that your Netflix membership has been placed on hold due to issues with your billing information. We kindly request to update your billing information as soon as possible to continue using your account without any interruption. To using your account as normally, please follow the instructions by click on link below: http://s957290943.onlinehome.us/ foldkws/?_rswasscs Netflix Services O
-
-EXPECTED URLS:
-    - http://s957290943.onlinehome.us/ foldkws/?_rswasscs
-
-EXTRACTED URLS:
-    - http://s957290943.onlinehome.us/
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - http://s957290943.onlinehome.us/
-
-FALSE NEGATIVES (MISSED URLS):
-    - http://s957290943.onlinehome.us/ foldkws/?_rswasscs
-
-------------------------------------------------------------------------------------------
 Sample ID : SMISH-0465
 Label     : URL_PRESENT
 Error type: BOTH_FP_AND_FN
@@ -2217,29 +2097,6 @@ None
 
 FALSE NEGATIVES (MISSED URLS):
     - kztpr.cc/toDJoir
-
-------------------------------------------------------------------------------------------
-Sample ID : SMISH-0487
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  Are you still looking for jobs online? Do you need extra income? Sellsr is looking for offline sales workers, ages 23-68, regardless of gender, at for $30-$200 a day. If you are interested, please send me a telegram at. t.me/+447864529328 Janey6583 or WhatsApp: +447521369469
-
-EXPECTED URLS:
-    - t.me/+447864529328 Janey6583
-
-EXTRACTED URLS:
-    - t.me/+447864529328
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - t.me/+447864529328
-
-FALSE NEGATIVES (MISSED URLS):
-    - t.me/+447864529328 Janey6583
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0491
@@ -2737,7 +2594,7 @@ MESSAGE:
   (AM#ZON) 163975 YOUR 4CCOUNT HAS BEEN I_OCKED,fix your bill-now. //unusa.id/9rua O
 
 EXPECTED URLS:
-    - unusa.id/9rua
+    - //unusa.id/9rua
 
 EXTRACTED URLS:
 None
@@ -2749,7 +2606,7 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
 None
 
 FALSE NEGATIVES (MISSED URLS):
-    - unusa.id/9rua
+    - //unusa.id/9rua
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0577
@@ -2760,7 +2617,7 @@ MESSAGE:
   (NFLXID#) 132231 #YOUR'SUBSCRIPTION' is on "HOID",Renew_your_bill _now!! //onx.la/00cfc O A Mensaje de texto ? A *Pay ?
 
 EXPECTED URLS:
-    - onx.la/00cfc
+    - //onx.la/00cfc
 
 EXTRACTED URLS:
 None
@@ -2772,7 +2629,7 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
 None
 
 FALSE NEGATIVES (MISSED URLS):
-    - onx.la/00cfc
+    - //onx.la/00cfc
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0580
@@ -2943,22 +2800,22 @@ Label     : URL_PRESENT
 Error type: BOTH_FP_AND_FN
 
 MESSAGE:
-  EDD- Your primary Funds Transfer account has been updated, if this was not you visit https://safe-eddprocess3527.duckdns.org/to cancel and block this attempt
+  EDD- Your primary Funds Transfer account has been updated, if this was not you visit https://safe-eddprocess3527.duckdns.org/ to cancel and block this attempt
 
 EXPECTED URLS:
-    - https://safe-eddprocess3527.duckdns.org/
+    - https://safe-eddprocess3527.duckdns.org/to
 
 EXTRACTED URLS:
-    - https://safe-eddprocess3527.duckdns.org/to
+    - https://safe-eddprocess3527.duckdns.org/
 
 CORRECT EXTRACTIONS:
 None
 
 FALSE POSITIVES (WRONG EXTRACTIONS):
-    - https://safe-eddprocess3527.duckdns.org/to
+    - https://safe-eddprocess3527.duckdns.org/
 
 FALSE NEGATIVES (MISSED URLS):
-    - https://safe-eddprocess3527.duckdns.org/
+    - https://safe-eddprocess3527.duckdns.org/to
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0630
@@ -3778,29 +3635,6 @@ FALSE NEGATIVES (MISSED URLS):
     - hqwr.link/77Taj8F
 
 ------------------------------------------------------------------------------------------
-Sample ID : SMISH-0779
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  [I.R.S ] You will receive a tax refund of $573.00, but cannot process it due to incomplete personal information. Please confirm your information in the link. https://irs.gov.direct-paying.com (Please reply "y", then exit the SMS, open the SMS activation link again, or copy the link and open it in Safari browser) The mission of the IRS is to help American taxpayers understand and meet their tax obligations and to provide them with the highest quality service.
-
-EXPECTED URLS:
-    - irs.gov.direct-paying.com
-
-EXTRACTED URLS:
-    - https://irs.gov.direct-paying.com
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - https://irs.gov.direct-paying.com
-
-FALSE NEGATIVES (MISSED URLS):
-    - irs.gov.direct-paying.com
-
-------------------------------------------------------------------------------------------
 Sample ID : SMISH-0783
 Label     : URL_PRESENT
 Error type: FALSE_NEGATIVE
@@ -3809,7 +3643,7 @@ MESSAGE:
   (M5G#812711) You FEDRIL RETURN W4S_B4N by the IR'S. DON'T WORRY, we' I I help you to F!x it, Click here> //sl.ut.ac.id/1spp
 
 EXPECTED URLS:
-    - sl.ut.ac.id/1spp
+    - //sl.ut.ac.id/1spp
 
 EXTRACTED URLS:
 None
@@ -3821,7 +3655,7 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
 None
 
 FALSE NEGATIVES (MISSED URLS):
-    - sl.ut.ac.id/1spp
+    - //sl.ut.ac.id/1spp
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0787
@@ -3855,7 +3689,7 @@ MESSAGE:
   I#R#S/ (M5G#357102) YOU FED3R4L RETURN W4S_B4N by the 1R'S. DON'T WORRY,we'll he! p you to F!x it, Click here> //sl.ut.ac.id/1spp
 
 EXPECTED URLS:
-    - sl.ut.ac.id/1spp
+    - //sl.ut.ac.id/1spp
 
 EXTRACTED URLS:
 None
@@ -3867,7 +3701,7 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
 None
 
 FALSE NEGATIVES (MISSED URLS):
-    - sl.ut.ac.id/1spp
+    - //sl.ut.ac.id/1spp
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0808
@@ -3878,7 +3712,7 @@ MESSAGE:
   (M5G#154943) Y0U FED3R4L RETURN W4S_B4N by the 1R'S. D0N'T W0RRY,we'II he!p you to F!x it,C!ick here> //sl.ut.ac.id/1spp
 
 EXPECTED URLS:
-    - sl.ut.ac.id/1spp
+    - //sl.ut.ac.id/1spp
 
 EXTRACTED URLS:
 None
@@ -3890,7 +3724,7 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
 None
 
 FALSE NEGATIVES (MISSED URLS):
-    - sl.ut.ac.id/1spp
+    - //sl.ut.ac.id/1spp
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0809
@@ -3914,29 +3748,6 @@ None
 
 FALSE NEGATIVES (MISSED URLS):
     - https://irs.gov.safe-paying.com
-
-------------------------------------------------------------------------------------------
-Sample ID : SMISH-0877
-Label     : URL_PRESENT
-Error type: BOTH_FP_AND_FN
-
-MESSAGE:
-  LEMON NADE You have a new notification: https://iaqwqtii.com/6hTbr Reply STOP to optout
-
-EXPECTED URLS:
-    - https://iaqwqtii.com
-
-EXTRACTED URLS:
-    - https://iaqwqtii.com/6hTbr
-
-CORRECT EXTRACTIONS:
-None
-
-FALSE POSITIVES (WRONG EXTRACTIONS):
-    - https://iaqwqtii.com/6hTbr
-
-FALSE NEGATIVES (MISSED URLS):
-    - https://iaqwqtii.com
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0886

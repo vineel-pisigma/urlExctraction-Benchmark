@@ -1,0 +1,837 @@
+====================================================================================================
+LINKIFY-IT FALSE NEGATIVE REPORT
+====================================================================================================
+
+Total benchmark messages: 1050
+Messages with false negatives: 92
+Total missing URL occurrences: 92
+
+====================================================================================================
+
+CASE 1
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0003
+Label: URL_PRESENT
+Message: BofA:Your account has been restricted, visit secbofa.page.link/NLt
+Expected URLs: ['secbofa.page.link/NLt']
+Extracted URLs: []
+MISSING URLs: ['secbofa.page.link/NLt']
+
+CASE 2
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0007
+Label: URL_PRESENT
+Message: Hey Niaz, help us answer a fast survey. We will give you a free watch in return. lksr.link/9pvvbF Txt Stop to end
+Expected URLs: ['lksr.link/9pvvbF']
+Extracted URLs: []
+MISSING URLs: ['lksr.link/9pvvbF']
+
+CASE 3
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0008
+Label: URL_PRESENT
+Message: 1 of 2 FRM:japho-Fe d3x.Ne.ws - MSG: Unsuccessful package from 1 April owed to you. Kindly assume ownership and confirm for delivery. (Con't) 2 of 2 https://wwj4w-fedex.us/jWXHwj?47965169(End) O?
+Expected URLs: ['https://wwj4w-fedex.us/jWXHwj?47965169']
+Extracted URLs: ['d3x.Ne.ws', 'https://wwj4w-fedex.us/jWXHwj?47965169(End)']
+MISSING URLs: ['https://wwj4w-fedex.us/jWXHwj?47965169']
+
+CASE 4
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0043
+Label: URL_PRESENT
+Message: Dear. You are invited to join the ""Bitc0in"" analysis group and join in the investment plan and earn 500-5K usd a day. ðððPlease click the ""Link"" below to joinððð\nhttps://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN
+Expected URLs: ['https://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN']
+Extracted URLs: []
+MISSING URLs: ['https://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN']
+
+CASE 5
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0051
+Label: URL_PRESENT
+Message: ALERT: Your Bank of America Prepaid EDD Debit Card has been blocked due to unusual activity. To reactivate your Bank of America Prepaid EDD Debit Card kindly visit us at http//:boaeddprepaidservices.com
+Expected URLs: ['boaeddprepaidservices.com']
+Extracted URLs: []
+MISSING URLs: ['boaeddprepaidservices.com']
+
+CASE 6
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0067
+Label: URL_PRESENT
+Message: 1 of 2 FRM:GetaPrizeBrand.com sms_id_YBJ431 MSG: Since youre a appreciated customer of Home Depot we have a gift valued at $100 dedicated to you (Con't 2 of 2 for your time. Just acknowledge this three question survey and you'll be compensated. sms_id_YBJ431| (End)
+Expected URLs: ['GetaPrizeBrand.com']
+Extracted URLs: []
+MISSING URLs: ['GetaPrizeBrand.com']
+
+CASE 7
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0070
+Label: URL_PRESENT
+Message: FRM:1B|UPS-ZOF05 SUBJ:www.pyr-upsi.website//isr1i2pF19389# MSG::KUO4alLsdi-a
+Expected URLs: ['www.pyr-upsi.website//isr1i2pF19389']
+Extracted URLs: []
+MISSING URLs: ['www.pyr-upsi.website//isr1i2pF19389']
+
+CASE 8
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0096
+Label: URL_PRESENT
+Message: FRM:gP8e_-UPS-NFIGe SUBJ:www.92wbj4jzupst.com//49epb8Rw17003# MSG: :IsEqWKMBuM-a4
+Expected URLs: ['www.92wbj4jzupst.com//49epb8Rw17003#']
+Extracted URLs: []
+MISSING URLs: ['www.92wbj4jzupst.com//49epb8Rw17003#']
+
+CASE 9
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0102
+Label: URL_PRESENT
+Message: [US POSTAL] Package cannot be delivered due to mismatching address, please correct on postalportal.site to recieve
+Expected URLs: ['postalportal.site']
+Extracted URLs: []
+MISSING URLs: ['postalportal.site']
+
+CASE 10
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0105
+Label: URL_PRESENT
+Message: FRM:AugustSurveys.com sms_id*NHR397 MSG:Since you are a appreciated customer of Costco we have a donation valued at $100 dedicated to you (Con't 2 of 2 for your efforts. Just respond to this two question survey and youll be compensated. [link] (End)
+Expected URLs: ['AugustSurveys.com']
+Extracted URLs: []
+MISSING URLs: ['AugustSurveys.com']
+
+CASE 11
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0107
+Label: URL_PRESENT
+Message: Navy Federal CU: You have successfully signed on from IP 52.203.18.141 (Ashburn VA, USA). If this wasn't you, visit nfcualert.site
+Expected URLs: ['nfcualert.site']
+Extracted URLs: []
+MISSING URLs: ['nfcualert.site']
+
+CASE 12
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0110
+Label: URL_PRESENT
+Message: FRM:KemH_-UPS-10esF SUBJ:www.nibtt9-upse.us//vofxbnno224123# MSG: :3lq9DWaATI-a
+Expected URLs: ['www.nibtt9-upse.us//vofxbnno224123#']
+Extracted URLs: []
+MISSING URLs: ['www.nibtt9-upse.us//vofxbnno224123#']
+
+CASE 13
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0118
+Label: URL_PRESENT
+Message: Unusual Activity : We've locked your Amazon account due to unusual activity. New Login from : Mozilla Firefox 8.7 [ 45.71.144.113 - Russia ] Our system has locked your Amazon account for security reasons. To unlock your Amazon account, please verify your identity below: https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60 9593c985923dadb61fe you do not verify your identity If before 24 hours, your Amazon account will be terminated.
+Expected URLs: ['https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60 9593c985923dadb61fe']
+Extracted URLs: ['https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60']
+MISSING URLs: ['https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f60 9593c985923dadb61fe']
+
+CASE 14
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0193
+Label: URL_PRESENT
+Message: PREPAIDBANKOFAMERICA: ALERT: Your online banking has been disabled due to new online updates. To update your information please verify at http//:boaonlineverified.com
+Expected URLs: ['boaonlineverified.com']
+Extracted URLs: []
+MISSING URLs: ['boaonlineverified.com']
+
+CASE 15
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0226
+Label: URL_PRESENT
+Message: FRM:Oprahstoday.com Discount#EX455123150 MSG:This giveaway is oprahs largest everl Discount#EX455123150
+Expected URLs: ['Oprahstoday.com']
+Extracted URLs: []
+MISSING URLs: ['Oprahstoday.com']
+
+CASE 16
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0228
+Label: URL_PRESENT
+Message: NETFLIX REMINDER. Frm:Neftlix MSG: We couldn't process the October NETFLIX monthly payment, and the account is under temporary locked, Kindly update your billing information at: http://www.web.billing problem3868.b3k5h.com to regain full access to your account and avoid any restrictions. NET-58259957 Stop.SMS rates may apply October-membership.
+Expected URLs: ['http://www.web.billing problem3868.b3k5h.com']
+Extracted URLs: ['http://www.web.billing', 'problem3868.b3k5h.com']
+MISSING URLs: ['http://www.web.billing problem3868.b3k5h.com']
+
+CASE 17
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0229
+Label: URL_PRESENT
+Message: FRM:www.OprahDeals.sbs (sms_ID=VRWDSAD614) MSG:Oprah's Biggest Give Away Ever! (sms_ID=VRWDSAD614)
+Expected URLs: ['www.OprahDeals.sbs']
+Extracted URLs: []
+MISSING URLs: ['www.OprahDeals.sbs']
+
+CASE 18
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0231
+Label: URL_PRESENT
+Message: FRM:www.Oprahs.diet (Voucher#CIGS97) MSG:Were Announcing Oprah's Latest Natural Flavor Dietary Candy Give  Away (Voucher#CIGS97)
+Expected URLs: ['www.Oprahs.diet']
+Extracted URLs: []
+MISSING URLs: ['www.Oprahs.diet']
+
+CASE 19
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0235
+Label: URL_PRESENT
+Message: <Subject: Friend Req> Do Hey It looks like we live really close. Check me out 3woe.xyz/bApNnm3lur Lets chat and maybe meet up soon. Talk soon
+Expected URLs: ['3woe.xyz/bApNnm3lur']
+Extracted URLs: []
+MISSING URLs: ['3woe.xyz/bApNnm3lur']
+
+CASE 20
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0281
+Label: URL_PRESENT
+Message: FRM:www.ClaimRefund.info (sms_ID=IYMVQIT264) MSG:Netflix is Refunding you $65. Remaining Time to Claim (48) hr (sms_ID=IYMVQIT264)
+Expected URLs: ['www.ClaimRefund.info']
+Extracted URLs: []
+MISSING URLs: ['www.ClaimRefund.info']
+
+CASE 21
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0286
+Label: URL_PRESENT
+Message: This is a gift to express our gratitude for your exceptional payment record. HAPPY 2023! T Mobile POSC9.XYZ/YgSpZZjZoh
+Expected URLs: ['POSC9.XYZ/YgSpZZjZoh']
+Extracted URLs: []
+MISSING URLs: ['POSC9.XYZ/YgSpZZjZoh']
+
+CASE 22
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0291
+Label: URL_PRESENT
+Message: Dear to join our BtC discussion Study Group, where you can learn to earn 600-4000 per day, Please click whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb uw
+Expected URLs: ['whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb']
+
+CASE 23
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0300
+Label: URL_PRESENT
+Message: FRM:oprahstoday.com/ Discount#LL123367615 MSG:Biggest Giveaway Oprah Has Ever Done| Discount#LL123367615
+Expected URLs: ['oprahstoday.com/']
+Extracted URLs: []
+MISSING URLs: ['oprahstoday.com/']
+
+CASE 24
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0306
+Label: URL_PRESENT
+Message: FRM:6r9y-(_-UPS-ohBvp SUBJ:www.xuwk4v-upsa.us//6qj9ihch18920# MSG: :wVURUADrn8-a4
+Expected URLs: ['www.xuwk4v-upsa.us//6qj9ihch18920#']
+Extracted URLs: []
+MISSING URLs: ['www.xuwk4v-upsa.us//6qj9ihch18920#']
+
+CASE 25
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0309
+Label: URL_PRESENT
+Message: 4:37 FRM:www.CelebTMZ.buzz (sms_ID=SHFJVXU438) MSG:Oprah's Biggest Give Away Ever! (sms_ID=SHFJVXU438)
+Expected URLs: ['www.CelebTMZ.buzz']
+Extracted URLs: []
+MISSING URLs: ['www.CelebTMZ.buzz']
+
+CASE 26
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0315
+Label: URL_PRESENT
+Message: Welcome to join our BtC discussion Study Group, where you can learn to earn 500-5000 per day, Please click whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf
+Expected URLs: ['whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf']
+
+CASE 27
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0317
+Label: URL_PRESENT
+Message: FRM:398f_UPS-_____yThXk SUBJ:www.nlrhc5m-upsi.us//na76f5Cg48967# MSG: :RZ8ibReG7M
+Expected URLs: ['www.nlrhc5m-upsi.us//na76f5Cg48967#']
+Extracted URLs: []
+MISSING URLs: ['www.nlrhc5m-upsi.us//na76f5Cg48967#']
+
+CASE 28
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0324
+Label: URL_PRESENT
+Message: <Subject: Notification : 84781> Due to a problem with your card information, we have disabled your amazon account for your security reasons. To unlock your account please follow link below: https://app.mailingboss.com/index.php/campaigns /63857c6fb397b/track-url/637fa8badd3d6/3143bbe318bdc11cead986a59dae0d6178a579c8 This is only v
+Expected URLs: ['https://app.mailingboss.com/index.php/campaigns /63857c6fb397b/track-url/637fa8badd3d6/3143bbe318bdc11cead986a59dae0d6178a579c8']
+Extracted URLs: ['https://app.mailingboss.com/index.php/campaigns']
+MISSING URLs: ['https://app.mailingboss.com/index.php/campaigns /63857c6fb397b/track-url/637fa8badd3d6/3143bbe318bdc11cead986a59dae0d6178a579c8']
+
+CASE 29
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0329
+Label: URL_PRESENT
+Message: (NETFLX) We have failed 3 times to extend your sub,fix your bill now > ://lnkd.in/g7jb5b_7
+Expected URLs: ['lnkd.in/g7jb5b_7']
+Extracted URLs: []
+MISSING URLs: ['lnkd.in/g7jb5b_7']
+
+CASE 30
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0333
+Label: URL_PRESENT
+Message: <Subject: Amazon MSG: 073444> We've locked your Amazon account due to unusual activity. New Login from : [2.202.98.120 - Albania] Browser: Mozilla Firefox To restore your account click link below: https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t 9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604 View all
+Expected URLs: ['https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t 9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604']
+Extracted URLs: ['https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t']
+MISSING URLs: ['https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t 9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604']
+
+CASE 31
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0334
+Label: URL_PRESENT
+Message: Greetings to Amazon Customer, As a new amazon regulation, we need to ask our customers to update their account information in order to continue using amazon shopping. Update Here: eb4.app/dfd5982b If the customer does not update the account information within the next 24 hours, your amazon account will be permanently closed. Amazon ID: 501868
+Expected URLs: ['eb4.app/dfd5982b']
+Extracted URLs: []
+MISSING URLs: ['eb4.app/dfd5982b']
+
+CASE 32
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0335
+Label: URL_PRESENT
+Message: <Subject: BOfA Notification: 80168742> We've locked your Bank Of America Account due to unusual activity. New Login from : [254.27.40.179 - Zimbabwe ] Browser: UC Browser To restore your account click link below: https://api.hubapi.com/Ctc /ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6j Nbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2c LYVCHGwQ40KIpqW515nb68m6k r2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+Expected URLs: ['https://api.hubapi.com/Ctc /ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6j Nbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2c LYVCHGwQ40KIpqW515nb68m6k r2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04']
+Extracted URLs: ['https://api.hubapi.com/Ctc']
+MISSING URLs: ['https://api.hubapi.com/Ctc /ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6j Nbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2c LYVCHGwQ40KIpqW515nb68m6k r2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04']
+
+CASE 33
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0343
+Label: URL_PRESENT
+Message: Your EDD (UI online) account needs urgent attention due to some irregular activities. Your account will be restricted if not verified. You are required to kindly click and sign up using your secured link provided below: http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce gR6EsgyEXA1ljmb0YYboEnsGvFXUwAslrbUhofCix4TnfW1c2KvWNSAm4alG30Khf2Rn9NamNMguHpHSQof8T6U3zDECrWiCrpe96umQHD3 P.S Complete the verification process to keep your EDD Debit card active.
+Expected URLs: ['http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce gR6EsgyEXA1ljmb0YYboEnsGvFXUwAslrbUhofCix4TnfW1c2KvWNSAm4alG30Khf2Rn9NamNMguHpHSQof8T6U3zDECrWiCrpe96umQHD3']
+Extracted URLs: ['http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce']
+MISSING URLs: ['http://justizama.mx/visaprepaid/edd/first.htm?dKWrvyq1b2pKb7EyPv6T40yvce gR6EsgyEXA1ljmb0YYboEnsGvFXUwAslrbUhofCix4TnfW1c2KvWNSAm4alG30Khf2Rn9NamNMguHpHSQof8T6U3zDECrWiCrpe96umQHD3']
+
+CASE 34
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0363
+Label: URL_PRESENT
+Message: FRM:oprahyes.com Discount#GM784449518 MSG: The Secret to Oprahs Weight Loss Discount#GM784449518
+Expected URLs: ['oprahyes.com']
+Extracted URLs: []
+MISSING URLs: ['oprahyes.com']
+
+CASE 35
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0370
+Label: URL_PRESENT
+Message: NETFIX_ID.073455 YOUR SUBSCRIPTION IS ON "HOID", Renewal-your-bill-now: //  @@,supr.link/hrXyP
+Expected URLs: ['supr.link/hrXyP']
+Extracted URLs: []
+MISSING URLs: ['supr.link/hrXyP']
+
+CASE 36
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0378
+Label: URL_PRESENT
+Message: USPS: Your package will be returned due to missing address details. Please update the address in time: m.eitdi.uspsdi.site USPS#RV4WZ1W1Z5 In an effort to keep it safe, you must update your address within 24 hours or your package will be returned to the seller.
+Expected URLs: ['m.eitdi.uspsdi.site']
+Extracted URLs: []
+MISSING URLs: ['m.eitdi.uspsdi.site']
+
+CASE 37
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0384
+Label: URL_PRESENT
+Message: ability, by central click to a join, whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk u Bitcoin OF AMERICA ar. You are invited to join the tcoin" analysis group and n in the investment plan and rn 1K-10K usd a day.
+Expected URLs: ['whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk']
+
+CASE 38
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0386
+Label: URL_PRESENT
+Message: apoplexy wether, ggame ,john it whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f
+Expected URLs: ['whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f']
+
+CASE 39
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0400
+Label: URL_PRESENT
+Message: FRM:|Voucher#FE745015|oprahstoday.com MSG:Oprah is doing her biggest giveawayl Voucher#E745015
+Expected URLs: ['oprahstoday.com']
+Extracted URLs: ['FE745015|oprahstoday.com']
+MISSING URLs: ['oprahstoday.com']
+
+CASE 40
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0410
+Label: URL_PRESENT
+Message: adjustment, bunch chair click to a ,join, whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK y Bitcoin OF AMERICA ar. You are invited to join the tcoin" analysis group and n in the investment plan and rn 1K-10K usd a day. ar. You are invited to join the tcoin" analysis group and n in the investment plan and rn 1K-10K usd a day.
+Expected URLs: ['whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK']
+
+CASE 41
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0411
+Label: URL_PRESENT
+Message: whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl my ears so that I could Bitcoin OF AMERICA ar. You are invited to join the tcoin" analysis group and n in the investment plan and rn 1K-10K usd a day.
+Expected URLs: ['whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl']
+
+CASE 42
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0418
+Label: URL_PRESENT
+Message: 1-1/ CID: CO4125 https:http://3260518391/co.php
+Expected URLs: ['http://3260518391/co.php']
+Extracted URLs: []
+MISSING URLs: ['http://3260518391/co.php']
+
+CASE 43
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0419
+Label: URL_PRESENT
+Message: |-// WIN.NER: 7609173833 https:http://3260518168///i13.php
+Expected URLs: ['http://3260518168///i13.php']
+Extracted URLs: []
+MISSING URLs: ['http://3260518168///i13.php']
+
+CASE 44
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0430
+Label: URL_PRESENT
+Message: address, buck celebrity click to ajoin, whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX f adventure, building chamber click to a ,join, whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX q
+Expected URLs: ['whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX']
+
+CASE 45
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0431
+Label: URL_PRESENT
+Message: aid, button chairman click to ajoin, whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys t
+Expected URLs: ['whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys']
+
+CASE 46
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0452
+Label: URL_PRESENT
+Message: We regret to inform you that your Netflix membership has been placed on hold due to issues with your billing information. We kindly request to update your billing information as soon as possible to continue using your account without any interruption. To using your account as normally, please follow the instructions by click on link below: http://s957290943.onlinehome.us/ foldkws/?_rswasscs Netflix Services O
+Expected URLs: ['http://s957290943.onlinehome.us/ foldkws/?_rswasscs']
+Extracted URLs: ['http://s957290943.onlinehome.us/']
+MISSING URLs: ['http://s957290943.onlinehome.us/ foldkws/?_rswasscs']
+
+CASE 47
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0468
+Label: URL_PRESENT
+Message: FRM:Oprahsgiveaway.com voucher#xxnlrispw MSG:Come together on a couple of the most excellent giveaways ever! You can't miss this opportunity. voucher#xxnlrispw
+Expected URLs: ['Oprahsgiveaway.com']
+Extracted URLs: []
+MISSING URLs: ['Oprahsgiveaway.com']
+
+CASE 48
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0487
+Label: URL_PRESENT
+Message: Are you still looking for jobs online? Do you need extra income? Sellsr is looking for offline sales workers, ages 23-68, regardless of gender, at for $30-$200 a day. If you are interested, please send me a telegram at. t.me/+447864529328 Janey6583 or WhatsApp: +447521369469
+Expected URLs: ['t.me/+447864529328 Janey6583']
+Extracted URLs: ['t.me/+447864529328']
+MISSING URLs: ['t.me/+447864529328 Janey6583']
+
+CASE 49
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0491
+Label: URL_PRESENT
+Message: Your overdue final toll invoice has been put on hold, please deal with it promptly, details:tinyurl.com/Rauchk
+Expected URLs: ['tinyurl.com/Rauchk']
+Extracted URLs: []
+MISSING URLs: ['tinyurl.com/Rauchk']
+
+CASE 50
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0494
+Label: URL_PRESENT
+Message: Free Msg: Your bill is paid for March. Thanks, here's a little gift for you: kxy.ps34.xyz/DfVPnmbxXR
+Expected URLs: ['kxy.ps34.xyz/DfVPnmbxXR']
+Extracted URLs: []
+MISSING URLs: ['kxy.ps34.xyz/DfVPnmbxXR']
+
+CASE 51
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0510
+Label: URL_PRESENT
+Message: Hello, Welcome to our group,You can learn how to earn $600 -1000 perday. Click and join us, whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx
+Expected URLs: ['whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx']
+Extracted URLs: []
+MISSING URLs: ['whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx']
+
+CASE 52
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0511
+Label: URL_PRESENT
+Message: Alert-Msg:sec1urd3-deprtmnt12.com/index.php?sy1t90
+Expected URLs: ['sec1urd3-deprtmnt12.com/index.php?sy1t90']
+Extracted URLs: []
+MISSING URLs: ['sec1urd3-deprtmnt12.com/index.php?sy1t90']
+
+CASE 53
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0519
+Label: URL_PRESENT
+Message: WELLS FARGO: Validation required on your account wowgo.app.link/luAzIC
+Expected URLs: ['wowgo.app.link/luAzIC']
+Extracted URLs: []
+MISSING URLs: ['wowgo.app.link/luAzIC']
+
+CASE 54
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0530
+Label: URL_PRESENT
+Message: OMG Jane - did you hear what happened with OPRA H? ubavul.online/vT3LWrR
+Expected URLs: ['ubavul.online/vT3LWrR']
+Extracted URLs: []
+MISSING URLs: ['ubavul.online/vT3LWrR']
+
+CASE 55
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0531
+Label: URL_PRESENT
+Message: No More Gym! No More Dieting! Its time to easily drop your excess weight and hit your goals with this revolutionary new keto pill. Just take 1 before bed and it'll work while you sleep. Get Your Exclusive Bottles Before They Sell Out forshot.online/CxJvD6M
+Expected URLs: ['forshot.online/CxJvD6M']
+Extracted URLs: []
+MISSING URLs: ['forshot.online/CxJvD6M']
+
+CASE 56
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0533
+Label: URL_PRESENT
+Message: get taken serious by guys with this iziroz.online/92N1ZWO
+Expected URLs: ['iziroz.online/92N1ZWO']
+Extracted URLs: []
+MISSING URLs: ['iziroz.online/92N1ZWO']
+
+CASE 57
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0534
+Label: URL_PRESENT
+Message: wow she was the best host ever setmade.online/4jdEbEK
+Expected URLs: ['setmade.online/4jdEbEK']
+Extracted URLs: []
+MISSING URLs: ['setmade.online/4jdEbEK']
+
+CASE 58
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0535
+Label: URL_PRESENT
+Message: Fit into the clothes in the back of your closet again with liftfor.online/t3W6FsY
+Expected URLs: ['liftfor.online/t3W6FsY']
+Extracted URLs: []
+MISSING URLs: ['liftfor.online/t3W6FsY']
+
+CASE 59
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0559
+Label: URL_PRESENT
+Message: Breaking: USA Says Goodbye to Dr Oz:holdadorn.com/OK2ROKY
+Expected URLs: ['holdadorn.com/OK2ROKY']
+Extracted URLs: []
+MISSING URLs: ['holdadorn.com/OK2ROKY']
+
+CASE 60
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0571
+Label: URL_PRESENT
+Message: Ne'tf!ix:658567 Your Subscr!pt!ons has_expired today.Click here to Re_new your bills //@risu.io/fTVXM
+Expected URLs: ['risu.io/fTVXM']
+Extracted URLs: []
+MISSING URLs: ['risu.io/fTVXM']
+
+CASE 61
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0572
+Label: URL_PRESENT
+Message: (NT#FLIX:382118) Your Subcript!ons will expire today,re-new your bills now //@risu.io/B10Sz O
+Expected URLs: ['risu.io/B10Sz']
+Extracted URLs: []
+MISSING URLs: ['risu.io/B10Sz']
+
+CASE 62
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0573
+Label: URL_PRESENT
+Message: NeTf!x_ID:354376 Your subscript!on has  expired today.Click here to renewal your bills // @shrtco.de/nllx01 O
+Expected URLs: ['shrtco.de/nllx01']
+Extracted URLs: []
+MISSING URLs: ['shrtco.de/nllx01']
+
+CASE 63
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0575
+Label: URL_PRESENT
+Message: (AM#ZON) 163975 YOUR 4CCOUNT HAS BEEN I_OCKED,fix your bill-now. //unusa.id/9rua O
+Expected URLs: ['unusa.id/9rua']
+Extracted URLs: ['//unusa.id/9rua']
+MISSING URLs: ['unusa.id/9rua']
+
+CASE 64
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0577
+Label: URL_PRESENT
+Message: (NFLXID#) 132231 #YOUR'SUBSCRIPTION' is on "HOID",Renew_your_bill _now!! //onx.la/00cfc O A Mensaje de texto ? A *Pay ?
+Expected URLs: ['onx.la/00cfc']
+Extracted URLs: ['//onx.la/00cfc']
+MISSING URLs: ['onx.la/00cfc']
+
+CASE 65
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0587
+Label: URL_PRESENT
+Message: Breaking Story! NBC threatens to fire Actress if she doesn't drop 30 pds in 2 months. Read this crazy story here ak90.xyz/VHtCnf804F how she keeps her job
+Expected URLs: ['ak90.xyz/VHtCnf804F']
+Extracted URLs: []
+MISSING URLs: ['ak90.xyz/VHtCnf804F']
+
+CASE 66
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0588
+Label: URL_PRESENT
+Message: 100% PURE CBD INFUSED I GUMMIES is powerful & natural. Reduce pain, & anxiety Get yours now! naturalcbdgummy.xyz/RKbHGkiTU9 Reply STOP to opt out
+Expected URLs: ['naturalcbdgummy.xyz/RKbHGkiTU9']
+Extracted URLs: []
+MISSING URLs: ['naturalcbdgummy.xyz/RKbHGkiTU9']
+
+CASE 67
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0589
+Label: URL_PRESENT
+Message: Mary, CBD COFFEE a powerful natural relief! Proven to reduce pain, aches, anxiety and stress. Get yours now! naturalcbdcoffee.xyz/1X0g3jAK5n Reply STOP to opt out
+Expected URLs: ['naturalcbdcoffee.xyz/1X0g3jAK5n']
+Extracted URLs: []
+MISSING URLs: ['naturalcbdcoffee.xyz/1X0g3jAK5n']
+
+CASE 68
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0592
+Label: URL_PRESENT
+Message: AM/AZON#254768 YOUR AM/AZON has been'I0cked',fix your-biIls detalLs-now! //_9qr.de/bvb2Bm
+Expected URLs: ['9qr.de/bvb2Bm']
+Extracted URLs: []
+MISSING URLs: ['9qr.de/bvb2Bm']
+
+CASE 69
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0612
+Label: URL_PRESENT
+Message: WELLS FARG O: Account temporarily locked. Visit use.app.link/wf
+Expected URLs: ['use.app.link/wf']
+Extracted URLs: []
+MISSING URLs: ['use.app.link/wf']
+
+CASE 70
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0621
+Label: URL_PRESENT
+Message: SHOCKING NEWS: Dr oz:broadoblong.com/PXPRjLI
+Expected URLs: ['broadoblong.com/PXPRjLI']
+Extracted URLs: []
+MISSING URLs: ['broadoblong.com/PXPRjLI']
+
+CASE 71
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0625
+Label: URL_PRESENT
+Message: EDD- Your primary Funds Transfer account has been updated, if this was not you visit https://safe-eddprocess3527.duckdns.org/to cancel and block this attempt
+Expected URLs: ['https://safe-eddprocess3527.duckdns.org/']
+Extracted URLs: ['https://safe-eddprocess3527.duckdns.org/to']
+MISSING URLs: ['https://safe-eddprocess3527.duckdns.org/']
+
+CASE 72
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0630
+Label: URL_PRESENT
+Message: You can earn 5000+ B_T-C investment every day, come and join us: www.awqvfz.rip/16logt
+Expected URLs: ['www.awqvfz.rip/16logt']
+Extracted URLs: []
+MISSING URLs: ['www.awqvfz.rip/16logt']
+
+CASE 73
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0654
+Label: URL_PRESENT
+Message: additional benefits here. dont worry over bills we are here to help Michael....v41qle.jz4721.net...Text stop 2 opt-out
+Expected URLs: ['v41qle.jz4721.net']
+Extracted URLs: []
+MISSING URLs: ['v41qle.jz4721.net']
+
+CASE 74
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0659
+Label: URL_PRESENT
+Message: Michael Pending Mobile Alert: Expires (11:59PM PST) : gpmkg0.online/Ym5Yb tifldKh Txt Stop to Stop
+Expected URLs: ['gpmkg0.online/Ym5Yb']
+Extracted URLs: []
+MISSING URLs: ['gpmkg0.online/Ym5Yb']
+
+CASE 75
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0664
+Label: URL_PRESENT
+Message: Michael Happy new year! Saw your number on your profile, shows you live close to me :) Lets chat slp2.xyz/sPldg93jsOW7 Add me here 15:03
+Expected URLs: ['slp2.xyz/sPldg93jsOW7']
+Extracted URLs: []
+MISSING URLs: ['slp2.xyz/sPldg93jsOW7']
+
+CASE 76
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0666
+Label: URL_PRESENT
+Message: Michael, are you stressed out? CBD has been medically proven to help support stress, anxiety and pain? cbdnews2.best/bhUisK72aa Reply STOP to opt out.
+Expected URLs: ['cbdnews2.best/bhUisK72aa']
+Extracted URLs: []
+MISSING URLs: ['cbdnews2.best/bhUisK72aa']
+
+CASE 77
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0671
+Label: URL_PRESENT
+Message: 5576@.getcash.hellofunds.space
+Expected URLs: ['getcash.hellofunds.space']
+Extracted URLs: []
+MISSING URLs: ['getcash.hellofunds.space']
+
+CASE 78
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0672
+Label: URL_PRESENT
+Message: hey Michael, how are you doing man? Check this controversial video out before it gets banned. Guess who this is (-: ju11n.xyz/hXwQ9T2DpP 13:10
+Expected URLs: ['ju11n.xyz/hXwQ9T2DpP']
+Extracted URLs: []
+MISSING URLs: ['ju11n.xyz/hXwQ9T2DpP']
+
+CASE 79
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0683
+Label: URL_PRESENT
+Message: T---[|]Mobile / We're all ears, help us to improve the T-Mobile experience you affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu
+Expected URLs: ['affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu']
+Extracted URLs: []
+MISSING URLs: ['affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu']
+
+CASE 80
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0714
+Label: URL_PRESENT
+Message: <#>BANKOFAMERICA: Update your account information due to repeated login attempts on boasmsportal.online immediately.
+Expected URLs: ['boasmsportal.online']
+Extracted URLs: []
+MISSING URLs: ['boasmsportal.online']
+
+CASE 81
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0719
+Label: URL_PRESENT
+Message: Your hardware wallet has been deactivated. Due to the new KYC regulations, you are required to pass vficton: ledger.com.device.id.657377.a.p/vficton
+Expected URLs: ['ledger.com.device.id']
+Extracted URLs: []
+MISSING URLs: ['ledger.com.device.id']
+
+CASE 82
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0743
+Label: URL_PRESENT
+Message: (no subject) USPS: Your package was temporarily returned due to an unavailable address. Please update the address in time: m.address.dfxwpnxh33ko.site USPS-ID-05M191BXNBXBKLH
+Expected URLs: ['m.address.dfxwpnxh33ko.site']
+Extracted URLs: []
+MISSING URLs: ['m.address.dfxwpnxh33ko.site']
+
+CASE 83
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0761
+Label: URL_PRESENT
+Message: USPostal: Your package delivery has been paused due to missing street information for the package delivery city. uspkgos.homes/D4d5t6
+Expected URLs: ['uspkgos.homes/D4d5t6']
+Extracted URLs: []
+MISSING URLs: ['uspkgos.homes/D4d5t6']
+
+CASE 84
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0767
+Label: URL_PRESENT
+Message: Note Reward will return to sender if you fail to collect it in Ashland: hqwr.link/77Taj8F
+Expected URLs: ['hqwr.link/77Taj8F']
+Extracted URLs: []
+MISSING URLs: ['hqwr.link/77Taj8F']
+
+CASE 85
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0779
+Label: URL_PRESENT
+Message: [I.R.S ] You will receive a tax refund of $573.00, but cannot process it due to incomplete personal information. Please confirm your information in the link. https://irs.gov.direct-paying.com (Please reply "y", then exit the SMS, open the SMS activation link again, or copy the link and open it in Safari browser) The mission of the IRS is to help American taxpayers understand and meet their tax obligations and to provide them with the highest quality service.
+Expected URLs: ['irs.gov.direct-paying.com']
+Extracted URLs: ['https://irs.gov.direct-paying.com']
+MISSING URLs: ['irs.gov.direct-paying.com']
+
+CASE 86
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0783
+Label: URL_PRESENT
+Message: (M5G#812711) You FEDRIL RETURN W4S_B4N by the IR'S. DON'T WORRY, we' I I help you to F!x it, Click here> //sl.ut.ac.id/1spp
+Expected URLs: ['sl.ut.ac.id/1spp']
+Extracted URLs: ['//sl.ut.ac.id/1spp']
+MISSING URLs: ['sl.ut.ac.id/1spp']
+
+CASE 87
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0793
+Label: URL_PRESENT
+Message: I#R#S/ (M5G#357102) YOU FED3R4L RETURN W4S_B4N by the 1R'S. DON'T WORRY,we'll he! p you to F!x it, Click here> //sl.ut.ac.id/1spp
+Expected URLs: ['sl.ut.ac.id/1spp']
+Extracted URLs: ['//sl.ut.ac.id/1spp']
+MISSING URLs: ['sl.ut.ac.id/1spp']
+
+CASE 88
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0807
+Label: URL_PRESENT
+Message: Your package arrived at the warehouse but could not be delivered due to incomplete address information. Please confirm your address in the link. https:// usps.serviceid.online (Please reply 1 and restart iMessage to activate the link or copy the link to open in your Safari browser) The U.S.P.S team wishes you a great day!
+Expected URLs: ['usps.serviceid.online']
+Extracted URLs: []
+MISSING URLs: ['usps.serviceid.online']
+
+CASE 89
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0808
+Label: URL_PRESENT
+Message: (M5G#154943) Y0U FED3R4L RETURN W4S_B4N by the 1R'S. D0N'T W0RRY,we'II he!p you to F!x it,C!ick here> //sl.ut.ac.id/1spp
+Expected URLs: ['sl.ut.ac.id/1spp']
+Extracted URLs: ['//sl.ut.ac.id/1spp']
+MISSING URLs: ['sl.ut.ac.id/1spp']
+
+CASE 90
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0809
+Label: URL_PRESENT
+Message: [ I.R.S ] You will receive a tax refund of $573.00, but cannot process it due to incomplete personal information. Please confirm your information in the link.\n\nhttps://irs.gov.safe-paying.com\n\nThe mission of the IRS is to help American taxpayers understand and meet their tax obligations and to provide them with the highest quality service.
+Expected URLs: ['https://irs.gov.safe-paying.com']
+Extracted URLs: []
+MISSING URLs: ['https://irs.gov.safe-paying.com']
+
+CASE 91
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0877
+Label: URL_PRESENT
+Message: LEMON NADE You have a new notification: https://iaqwqtii.com/6hTbr Reply STOP to optout
+Expected URLs: ['https://iaqwqtii.com']
+Extracted URLs: ['https://iaqwqtii.com/6hTbr']
+MISSING URLs: ['https://iaqwqtii.com']
+
+CASE 92
+----------------------------------------------------------------------------------------------------
+Sample ID: SMISH-0930
+Label: URL_PRESENT
+Message: Refund Validation Request: Your cooperation is requested to validate your $863.35 refund via our online verification process. sqanzq.-com/cb8183
+Expected URLs: ['sqanzq.-com/cb8183']
+Extracted URLs: []
+MISSING URLs: ['sqanzq.-com/cb8183']
