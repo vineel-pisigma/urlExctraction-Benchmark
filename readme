@@ -1,75 +1,282 @@
-SMS Spam Collection v.1
--------------------------
-
-1. DESCRIPTION
---------------
-
-The SMS Spam Collection v.1 (hereafter the corpus) is a set of SMS tagged messages that have been collected for SMS Spam research. It contains one set of SMS messages in English of 5,574 messages, tagged acording being ham (legitimate) or spam. 
-
-1.1. Compilation
-----------------
-
-This corpus has been collected from free or free for research sources at the Web:
-
-- A collection of between 425 SMS spam messages extracted manually from the Grumbletext Web site. This is a UK forum in which cell phone users make public claims about SMS spam messages, most of them without reporting the very spam message received. The identification of the text of spam messages in the claims is a very hard and time-consuming task, and it involved carefully scanning hundreds of web pages. The Grumbletext Web site is: http://www.grumbletext.co.uk/
-- A list of 450 SMS ham messages collected from Caroline Tag's PhD Theses available at http://etheses.bham.ac.uk/253/1/Tagg09PhD.pdf
-- A subset of 3,375 SMS ham messages of the NUS SMS Corpus (NSC), which is a corpus of about 10,000 legitimate messages collected for research at the Department of Computer Science at the National University of Singapore. The messages largely originate from Singaporeans and mostly from students attending the University. These messages were collected from volunteers who were made aware that their contributions were going to be made publicly available. The NUS SMS Corpus is avalaible at: http://www.comp.nus.edu.sg/~rpnlpir/downloads/corpora/smsCorpus/
-- The amount of 1,002 SMS ham messages and 322 spam messages extracted from the SMS Spam Corpus v.0.1 Big created by Jos� Mar�a G�mez Hidalgo and public available at: http://www.esp.uem.es/jmgomez/smsspamcorpus/
 
 
-1.2. Statistics
----------------
+# URL Extraction Benchmark
 
-There is one collection:
+A benchmark project for evaluating URL extraction from SMS and message text. It compares a custom PiSigma extractor with existing Python URL-detection libraries, focusing on extraction precision, recall, exact message-level results, false positives, and false negatives.
 
-- The SMS Spam Collection v.1 (text file: smsspamcollection) has a total of 4,827 SMS legitimate messages (86.6%) and a total of 747 (13.4%) spam messages.
+> **Current focus:** Investigating the false negatives from Linkify-it configured with the IANA top-level domain list before selecting an approach for PiSigma.
 
+## 1. Project objectives
 
-1.3. Format
------------
+- Evaluate how accurately different approaches identify URL strings in messages.
+- Preserve the original visible URL text rather than silently repairing or normalizing it.
+- Measure false positives and false negatives independently.
+- Investigate missed URLs by examining the original message and expected annotation.
+- Identify limitations involving unusual schemes, bare domains, punctuation, malformed prefixes, and message formatting.
+- Select an approach based on benchmark evidence rather than assumptions.
 
-The files contain one message per line. Each line is composed by two columns: one with label (ham or spam) and other with the raw text. Here are some examples:
+## 2. Project structure
 
-ham   What you doing?how are you?
-ham   Ok lar... Joking wif u oni...
-ham   dun say so early hor... U c already then say...
-ham   MY NO. IN LUTON 0125698789 RING ME IF UR AROUND! H*
-ham   Siva is in hostel aha:-.
-ham   Cos i was out shopping wif darren jus now n i called him 2 ask wat present he wan lor. Then he started guessing who i was wif n he finally guessed darren lor.
-spam   FreeMsg: Txt: CALL to No: 86888 & claim your reward of 3 hours talk time to use from your phone now! ubscribe6GBP/ mnth inc 3hrs 16 stop?txtStop
-spam   Sunshine Quiz! Win a super Sony DVD recorder if you canname the capital of Australia? Text MQUIZ to 82277. B
-spam   URGENT! Your Mobile No 07808726822 was awarded a L2,000 Bonus Caller Prize on 02/09/03! This is our 2nd attempt to contact YOU! Call 0871-872-9758 BOX95QU
+The following is the working structure based on the files used during the benchmark. Confirm it against the current repository before treating it as a complete directory listing.
 
-Note: messages are not chronologically sorted.
+```text
+url-extraction-benchmark/
+│
+├── datasets/
+│   ├── raw/
+│   │   ├── smishtank.csv
+│   │   ├── smishtank_manual_review.csv
+│   │   ├── smishtank_review_classification.csv
+│   │   └── possible_multiple_urls.csv
+│   │
+│   ├── verified_smishtank.csv
+│   └── smishtank_extraction_benchmark.csv
+│
+├── data/
+│   └── iana_tlds.txt
+│
+├── scripts/
+│   ├── evaluate_url_extractor.py
+│   ├── evaluate_linkify.py
+│   ├── evaluate_urlextract.py
+│   ├── evaluate_linkify_routed.py
+│   ├── evaluate_linkify_iana.py
+│   └── run_all_benchmarks.py
+│
+├── results/
+│   ├── url_extractor_report.txt
+│   ├── url_extractor_details.csv
+│   ├── linkify_report.txt
+│   ├── linkify_details.csv
+│   ├── linkify_routed_report.txt
+│   ├── linkify_routed_details.csv
+│   ├── linkify_iana_report.txt
+│   ├── linkify_iana_details.csv
+│   ├── urlextract_report.txt
+│   ├── urlextract_details.csv
+│   ├── all_approaches_metrics.txt
+│   └── all_approaches_full_output.txt
+│
+└── README.md
+```
 
+## 3. Dataset
 
-2. USAGE
---------
+### SmishTank extraction benchmark
 
-We offer a comprehensive study of this corpus in the following paper that is under review. This work presents a number of statistics, studies and baseline results for several machine learning methods.
+**Benchmark file:** `datasets/smishtank_extraction_benchmark.csv`
 
-[1] Almeida, T.A., G�mez Hidalgo, J.M., Yamakami, A. Contributions to the study of SMS Spam Filtering: New Collection and Results. Proceedings of the 2011 ACM Symposium on Document Engineering (ACM DOCENG'11), Mountain View, CA, USA, 2011. (Under review)
+| Property | Value |
+|---|---:|
+| Total messages | 1,049 |
+| Messages with expected URLs | 929 |
+| Messages without expected URLs | 120 |
+| Expected URL occurrences | 937 |
+| Multi-URL messages | 7 |
 
+The benchmark contains URL-positive and URL-negative messages. It includes examples with ordinary domains, URL paths, shortened links, unusual schemes, and malformed-looking URL strings.
 
-3. ABOUT
---------
+**Important:** The dataset's expected URLs are extraction annotations, not a guarantee that every candidate is a valid, reachable, or registered URL.
 
-The corpus has been collected by Tiago Agostinho de Almeida (http://www.dt.fee.unicamp.br/~tiago) and Jos� Mar�a G�mez Hidalgo (http://www.esp.uem.es/jmgomez).
+### Dataset fields
 
-We would like to thank Dr. Min-Yen Kan (http://www.comp.nus.edu.sg/~kanmy/) and his team for making the NUS SMS Corpus available. See: http://www.comp.nus.edu.sg/~rpnlpir/downloads/corpora/smsCorpus/. He is currently collecting a bigger SMS corpus at: http://wing.comp.nus.edu.sg:8080/SMSCorpus/
+| Field | Description |
+|---|---|
+| `sample_id` | Unique message identifier |
+| `message` | Original message text supplied to the extractor |
+| `expected_urls` | JSON list of expected URL strings |
+| `label` | Benchmark URL-presence label |
 
-4. LICENSE/DISCLAIMER
----------------------
+### Annotation principles
 
-We would appreciate if:
+1. Preserve the original visible text.
+2. Do not repair malformed URLs during extraction.
+3. Do not assume that a URL is invalid just because it looks unusual.
+4. Distinguish a visible URL candidate from a URL's eventual redirect destination.
+5. Keep URL extraction separate from URL validation, reputation checks, and redirect analysis.
+6. Review ambiguous boundaries manually rather than automatically treating a library's output as ground truth.
 
-- In case you find this corpus useful, please make a reference to previous paper and the web page: http://www.dt.fee.unicamp.br/~tiago/smsspamcollection/ in your papers, research, etc.
-- Send us a message to tiago@dt.fee.unicamp.br in case you make use of the corpus.
+Some manually reviewed annotations join fragments that appeared to form a complete URL despite spaces in the original text. These cases should be documented as reconstructed annotations, not literal contiguous-substring matches.
 
-The SMS Spam Collection v.1 is provided for free and with no limitations excepting:
+## 4. Evaluated approaches
 
-1. Tiago Agostinho de Almeida and Jos� Mar�a G�mez Hidalgo hold the copyrigth (c) for the SMS Spam Collection v.1.
+### 4.1 PiSigma URLExtractor
 
-2. No Warranty/Use At Your Risk. THE CORPUS IS MADE AT NO CHARGE. ACCORDINGLY, THE CORPUS IS PROVIDED `AS IS,' WITHOUT WARRANTY OF ANY KIND, INCLUDING WITHOUT LIMITATION THE WARRANTIES THAT THEY ARE MERCHANTABLE, FIT FOR A PARTICULAR PURPOSE OR NON-INFRINGING. YOU ARE SOLELY RESPONSIBLE FOR YOUR USE, DISTRIBUTION, MODIFICATION, REPRODUCTION AND PUBLICATION OF THE CORPUS AND ANY DERIVATIVE WORKS THEREOF BY YOU AND ANY OF YOUR SUBLICENSEES (COLLECTIVELY, `YOUR CORPUS USE'). THE ENTIRE RISK AS TO YOUR CORPUS USE IS BORNE BY YOU. YOU AGREE TO INDEMNIFY AND HOLD THE COPYRIGHT HOLDERS, AND THEIR AFFILIATES HARMLESS FROM ANY CLAIMS ARISING FROM OR RELATING TO YOUR CORPUS USE.
+Custom regular-expression-based extractor developed for the PiSigma project.
 
-3. Limitation of Liability. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR THEIR AFFILIATES, OR THE CORPUS CONTRIBUTING EDITORS, BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF GOODWILL OR ANY AND ALL OTHER COMMERCIAL DAMAGES OR LOSSES, EVEN IF ADVISED OF THE POSSIBILITY THEREOF, AND REGARDLESS OF WHETHER ANY CLAIM IS BASED UPON ANY CONTRACT, TORT OR OTHER LEGAL OR EQUITABLE THEORY, RELATING OR ARISING FROM THE CORPUS, YOUR CORPUS USE OR THIS LICENSE AGREEMENT.
+Evaluates:
+- HTTP and HTTPS schemes.
+- Obfuscated scheme forms such as `hxxp`.
+- Bare domains and `www` domains.
+- Paths, queries, fragments, and IP-address candidates.
+- Trailing punctuation cleanup.
+- Duplicate removal.
+
+The extractor is intended to preserve the visible candidate. It does not validate, repair, or classify URLs.
+
+### 4.2 Linkify-it
+
+Uses `linkify-it-py` to identify link-like strings in message text.
+
+This provides a library-based baseline for comparison with the custom extractor.
+
+### 4.3 Linkify-it with email routing
+
+Separates `mailto:` matches from URL candidates to avoid counting email addresses as extracted URLs.
+
+This is evaluated separately to measure the effect of email handling on precision and false positives.
+
+### 4.4 Linkify-it with IANA TLDs
+
+Uses the IANA top-level domain list from:
+
+`data/iana_tlds.txt`
+
+The list is loaded into Linkify-it with its TLD configuration enabled. This tests whether broader TLD coverage improves bare-domain detection and recall.
+
+### 4.5 URLExtract
+
+Uses the `urlextract` Python package as another independent extraction baseline.
+
+## 5. Benchmark scripts
+
+| Script | Purpose |
+|---|---|
+| `evaluate_url_extractor.py` | Evaluates the custom PiSigma extractor |
+| `evaluate_linkify.py` | Evaluates the default Linkify-it approach |
+| `evaluate_urlextract.py` | Evaluates URLExtract |
+| `evaluate_linkify_routed.py` | Evaluates Linkify-it with email routing |
+| `evaluate_linkify_iana.py` | Evaluates Linkify-it with IANA TLDs |
+| `run_all_benchmarks.py` | Runs all approaches and consolidates outputs |
+
+### Run the benchmark
+
+```bash
+cd ~/pisigma/url-extraction-benchmark
+source .venv/bin/activate
+
+python scripts/run_all_benchmarks.py
+```
+
+View the consolidated metrics:
+
+```bash
+cat results/all_approaches_metrics.txt
+```
+
+View the complete output:
+
+```bash
+less results/all_approaches_full_output.txt
+```
+
+## 6. Evaluation metrics
+
+- **Precision:** Of all extracted URL candidates, how many match the expected URLs?
+- **Recall:** Of all expected URLs, how many were successfully extracted?
+- **F1-score:** Harmonic mean of precision and recall.
+- **Exact message accuracy:** Percentage of messages for which the extracted URL set exactly matches the expected URL set.
+- **False positives (FP):** Extracted candidates that were not expected.
+- **False negatives (FN):** Expected URLs that were not extracted.
+
+The benchmark compares URL sets per message. Repeated identical URL occurrences within one message are not counted as separate matches.
+
+## 7. Results comparison
+
+The following values are the recorded benchmark snapshot before the latest annotation review was completed.
+
+| Approach | Precision | Recall | F1-score | Exact message accuracy |
+|---|---:|---:|---:|---:|
+| PiSigma URLExtractor | 90.62% | Not recorded | Not recorded | 84.27% |
+| Linkify-it | 96.85% | 91.89% | 94.30% | 90.66% |
+| Linkify-it + email routing | **97.29%** | 91.89% | 94.51% | 90.94% |
+| Linkify-it + IANA TLDs | 96.43% | **95.20%** | **95.81%** | **93.23%** |
+| URLExtract | 92.71% | 92.32% | 92.51% | 89.99% |
+
+### Recorded extraction counts
+
+| Approach | TP | FP | FN |
+|---|---:|---:|---:|
+| Linkify-it | 861 | 28 | 76 |
+| Linkify-it + email routing | 861 | 24 | 76 |
+| Linkify-it + IANA TLDs | 892 | 33 | 45 |
+| URLExtract | 865 | 68 | 72 |
+
+The custom PiSigma evaluator did not record the full set of counts in the comparison snapshot.
+
+### Initial observations
+
+- Linkify-it with email routing recorded the highest precision.
+- Linkify-it with IANA TLDs recorded the highest recall, F1-score, and exact message accuracy.
+- Adding IANA TLDs reduced the recorded false negatives from 76 to 45 compared with default Linkify-it.
+- URLExtract detected more candidates, but also produced more false positives in this evaluation.
+- These results identify candidates for further testing; they do not establish that any approach is ready for production.
+
+## 8. Linkify-it + IANA TLDs: false-negative investigation
+
+The latest false-negative review identified **45 missed expected URL occurrences across 45 messages** in the 1,049-message benchmark.
+
+The investigation groups the cases by the kind of extraction challenge. These are preliminary categories based on the visible message text, not final decisions to exclude samples from the benchmark.
+
+| Category | Count | Sample IDs | Investigation |
+|---|---:|---|---|
+| Custom URI schemes | 10 | SMISH-0043, 0291, 0315, 0384, 0386, 0410, 0411, 0430, 0431, 0510 | WhatsApp `whatsapp://` links; determine whether the extraction contract includes non-HTTP URI schemes. |
+| Sender/subject metadata fields | 16 | SMISH-0067, 0070, 0096, 0105, 0110, 0226, 0229, 0231, 0281, 0300, 0306, 0309, 0317, 0363, 0400, 0468 | URL candidates appear in `FRM:` or `SUBJ:` fields. Decide whether these fields are part of the production input. |
+| Malformed scheme or prefix formatting | 5 | SMISH-0051, 0193, 0329, 0418, 0419 | Examples include `http//:`, `://`, and repeated scheme prefixes. |
+| Delimiter and punctuation interference | 4 | SMISH-0571, 0572, 0573, 0592 | URL candidates are preceded by unusual separators or punctuation. |
+| Embedded or unusual text boundaries | 6 | SMISH-0491, 0511, 0559, 0621, 0654, 0671 | URL candidates are attached to surrounding text or unusual characters. |
+| URL boundary or unusual domain forms | 4 | SMISH-0625, 0719, 0809, 0930 | Requires careful review of the exact visible candidate and its boundaries. |
+| **Total** | **45** | | |
+
+### Scope decisions still required
+
+Two decisions affect how these false negatives should be interpreted:
+
+1. **Metadata fields:** If PiSigma receives the complete message string, URL candidates in `FRM:` and `SUBJ:` should be considered. If PiSigma receives only the SMS body, those cases may be outside the production input contract.
+2. **Custom URI schemes:** `whatsapp://` is a URI scheme, not an ordinary HTTP/HTTPS web URL. Decide whether the extractor's scope is web URLs only or broader URI candidates.
+
+Do not remove these cases from the benchmark until the production input and extraction scope are explicitly defined.
+
+### Important boundary examples
+
+| Sample | Expected candidate | Review point |
+|---|---|---|
+| SMISH-0329 | `lnkd.in/g7jb5b_7` | Candidate follows an incomplete `://` prefix |
+| SMISH-0418 | `http://3260518391/co.php` | Repeated/malformed scheme prefix |
+| SMISH-0573 | `shrtco.de/nllx01` | Candidate follows `// @` |
+| SMISH-0592 | `9qr.de/bvb2Bm` | Candidate follows `//_` |
+| SMISH-0625 | `https://safe-eddprocess3527.duckdns.org/to` | Confirm the intended path boundary |
+| SMISH-0719 | `ledger.com.device.id.657377.a.p/vficton` | Preserve the complete visible candidate |
+| SMISH-0930 | `sqanzq.-com/cb8183` | Preserve the visible malformed-looking domain text |
+
+## 9. Extraction is not validation
+
+This benchmark measures whether an approach finds the visible URL candidate.
+
+It does not measure:
+
+- Whether the URL is syntactically valid.
+- Whether the domain exists in DNS.
+- Whether the website is reachable.
+- Whether the URL is malicious.
+- Whether a URL redirects to another destination.
+- Whether a browser or messaging application interprets the candidate as clickable.
+
+These should be evaluated as separate stages.
+
+## 10. Current conclusion and next steps
+
+Linkify-it with the IANA TLD list is currently the strongest recorded baseline by recall, F1-score, and exact message accuracy.
+
+Before selecting it for PiSigma:
+
+1. Finish reviewing all 45 false negatives.
+2. Decide whether metadata fields and custom URI schemes belong to the extraction scope.
+3. Review false positives separately.
+4. Verify the benchmark annotations against the original source messages.
+5. Rerun all benchmark scripts after annotation changes.
+6. Compare the final results against the custom PiSigma URLExtractor.
+7. Test the selected approach on independent messages before production integration.
+
+**Current status:** Benchmarking and error analysis. No library has been selected as the final production extractor.
+
