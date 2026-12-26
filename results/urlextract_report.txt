@@ -938,11 +938,11 @@ False negatives: ["affiliation.software/agrieuro/c47604-98571?url=https://Isto.m
 Sample ID: SMISH-0719
 Label: URL_PRESENT
 Message: Your hardware wallet has been deactivated. Due to the new KYC regulations, you are required to pass vficton: ledger.com.device.id.657377.a.p/vficton
-Expected: ["ledger.com.device.id"]
+Expected: ["ledger.com.device.id.657377.a.p/vficton"]
 Extracted: []
 Correct: []
 False positives: []
-False negatives: ["ledger.com.device.id"]
+False negatives: ["ledger.com.device.id.657377.a.p/vficton"]
 
 ------------------------------------------------------------------------------------------
 Sample ID: SMISH-0720

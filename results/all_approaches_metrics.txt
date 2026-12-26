@@ -1,0 +1,1690 @@
+BENCHMARK METRICS: 2026-12-26 17:24:41 IST
+==========================================================================================
+
+==========================================================================================
+PiSigma URLExtractor
+==========================================================================================
+Total messages evaluated : 1049
+Expected URL occurrences: 937
+Extracted URL occurrences: 896
+True Positives  (TP): 812
+False Positives (FP): 84
+False Negatives (FN): 125
+Precision: 0.9062 (90.62%)
+Recall   : 0.8666 (86.66%)
+F1 Score : 0.8860 (88.60%)
+Exact-match accuracy: 84.27%
+4. NEGATIVE MESSAGE EVALUATION
+Negative false-positive rate: 3.33%
+5. MULTI-URL MESSAGE EVALUATION
+Multi-URL messages: 7
+Multi-URL exact-match accuracy: 85.71%
+Total messages with extraction errors: 165
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Unusual Activity : We've suspend your Amazon account due to unusual activity. Login attempt blocked from : Mozilla Firefox 8.7 [168.254.81.174 - Turkey] Our system has suspend your Amazon account for security reasons. To unlock your Amazon account, please verify with link below: http://www.xprswebsite.com/free/userf111/redirf111/?=5826865 You need to take action within 2 days before account will be suspended. Regards, Amazon Teams
+EXPECTED URLS:
+- http://www.xprswebsite.com/free/userf111/redirf111/?=5826865
+EXTRACTED URLS:
+- http://www.xprswebsite.com/free/userf111/redirf111/?=5826865
+- http://www.xprswebsite.com/free/userf111/redirf111/?=5826865
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+FRM:1B|UPS-ZOF05 SUBJ:www.pyr-upsi.website//isr1i2pF19389# MSG::KUO4alLsdi-a
+EXPECTED URLS:
+- www.pyr-upsi.website//isr1i2pF19389
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+- www.pyr-upsi.website//isr1i2pF19389
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+<Subject: Amazon MSG: 073444> We've locked your Amazon account due to unusual activity. New Login from : [2.202.98.120 - Albania] Browser: Mozilla Firefox To restore your account click link below: https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604 View all
+EXPECTED URLS:
+- https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
+EXTRACTED URLS:
+- https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
+- https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+<Subject: BOfA Notification: 80168742> We've locked your Bank Of America Account due to unusual activity. New Login from : [254.27.40.179 - Zimbabwe ] Browser: UC Browser To restore your account click link below: https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+EXPECTED URLS:
+- https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+EXTRACTED URLS:
+- https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+- https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+Error type: FALSE_NEGATIVE
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+EXPECTED URLS:
+EXTRACTED URLS:
+FALSE POSITIVES (WRONG EXTRACTIONS):
+FALSE NEGATIVES (MISSED URLS):
+
+==========================================================================================
+Linkify-it
+==========================================================================================
+Total messages: 1049
+Expected URLs: 937
+Extracted URLs: 889
+True Positives: 861
+False Positives: 28
+False Negatives: 76
+Precision: 0.9685 (96.85%)
+Recall: 0.9189 (91.89%)
+F1 Score: 0.9430 (94.30%)
+Exact-match accuracy: 90.66%
+NEGATIVE MESSAGE EVALUATION
+Negative false-positive rate: 2.50%
+MULTI-URL EVALUATION
+Multi-URL messages: 7
+Exact-match accuracy: 100.00%
+Expected: ["secbofa.page.link/NLt"]
+Extracted: []
+False positives: []
+False negatives: ["secbofa.page.link/NLt"]
+Expected: ["lksr.link/9pvvbF"]
+Extracted: []
+False positives: []
+False negatives: ["lksr.link/9pvvbF"]
+Expected: ["https://wwj4w-fedex.us/jWXHwj?47965169(End)"]
+Extracted: ["d3x.Ne.ws", "https://wwj4w-fedex.us/jWXHwj?47965169(End)"]
+False positives: ["d3x.Ne.ws"]
+False negatives: []
+Expected: ["https://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN"]
+Extracted: []
+False positives: []
+False negatives: ["https://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN"]
+Expected: ["boaeddprepaidservices.com"]
+Extracted: []
+False positives: []
+False negatives: ["boaeddprepaidservices.com"]
+Expected: ["GetaPrizeBrand.com"]
+Extracted: []
+False positives: []
+False negatives: ["GetaPrizeBrand.com"]
+Message: FRM:1B|UPS-ZOF05 SUBJ:www.pyr-upsi.website//isr1i2pF19389# MSG::KUO4alLsdi-a
+Expected: ["www.pyr-upsi.website//isr1i2pF19389"]
+Extracted: []
+False positives: []
+False negatives: ["www.pyr-upsi.website//isr1i2pF19389"]
+Expected: ["W3NGZ.COM/6blDog8jzc"]
+Extracted: ["la.st", "pa.id", "W3NGZ.COM/6blDog8jzc"]
+False positives: ["la.st", "pa.id"]
+False negatives: []
+Expected: ["uEZF2.Com/GDI2hthgG1"]
+Extracted: ["la.st", "he.re", "uEZF2.Com/GDI2hthgG1"]
+False positives: ["he.re", "la.st"]
+False negatives: []
+Expected: ["www.92wbj4jzupst.com//49epb8Rw17003#"]
+Extracted: []
+False positives: []
+False negatives: ["www.92wbj4jzupst.com//49epb8Rw17003#"]
+Expected: ["f4RSX.COM/8vxyyUpY4d"]
+Extracted: ["Septemb.er", "f4RSX.COM/8vxyyUpY4d"]
+False positives: ["Septemb.er"]
+False negatives: []
+Expected: ["postalportal.site"]
+Extracted: []
+False positives: []
+False negatives: ["postalportal.site"]
+Expected: ["AugustSurveys.com"]
+Extracted: []
+False positives: []
+False negatives: ["AugustSurveys.com"]
+Expected: ["nfcualert.site"]
+Extracted: []
+False positives: []
+False negatives: ["nfcualert.site"]
+Expected: ["www.nibtt9-upse.us//vofxbnno224123#"]
+Extracted: []
+False positives: []
+False negatives: ["www.nibtt9-upse.us//vofxbnno224123#"]
+Expected: ["boaonlineverified.com"]
+Extracted: []
+False positives: []
+False negatives: ["boaonlineverified.com"]
+Expected: ["Oprahstoday.com"]
+Extracted: []
+False positives: []
+False negatives: ["Oprahstoday.com"]
+Expected: ["www.OprahDeals.sbs"]
+Extracted: []
+False positives: []
+False negatives: ["www.OprahDeals.sbs"]
+Expected: ["www.Oprahs.diet"]
+Extracted: []
+False positives: []
+False negatives: ["www.Oprahs.diet"]
+Expected: ["3woe.xyz/bApNnm3lur"]
+Extracted: []
+False positives: []
+False negatives: ["3woe.xyz/bApNnm3lur"]
+Expected: ["https://l.ead.me/Amazon-Account-Verify-ID9517453"]
+Extracted: ["Amazon.com", "https://l.ead.me/Amazon-Account-Verify-ID9517453"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["www.ClaimRefund.info"]
+Extracted: []
+False positives: []
+False negatives: ["www.ClaimRefund.info"]
+Expected: ["https://www.weblaunch.hu/free/main38/mail?=749000072"]
+Extracted: ["Amazon.com", "https://www.weblaunch.hu/free/main38/mail?=749000072"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["POSC9.XYZ/YgSpZZjZoh"]
+Extracted: []
+False positives: []
+False negatives: ["POSC9.XYZ/YgSpZZjZoh"]
+Expected: ["https://website.roomraccoon.com/free/help96/mail?=70352032"]
+Extracted: ["Amazon.com", "https://website.roomraccoon.com/free/help96/mail?=70352032"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb"]
+Expected: ["oprahstoday.com/"]
+Extracted: []
+False positives: []
+False negatives: ["oprahstoday.com/"]
+Expected: ["www.xuwk4v-upsa.us//6qj9ihch18920#"]
+Extracted: []
+False positives: []
+False negatives: ["www.xuwk4v-upsa.us//6qj9ihch18920#"]
+Expected: ["www.CelebTMZ.buzz"]
+Extracted: []
+False positives: []
+False negatives: ["www.CelebTMZ.buzz"]
+Expected: ["whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf"]
+Expected: ["www.nlrhc5m-upsi.us//na76f5Cg48967#"]
+Extracted: []
+False positives: []
+False negatives: ["www.nlrhc5m-upsi.us//na76f5Cg48967#"]
+Expected: ["https://tinyurl.com/2e2e85bw"]
+Extracted: ["FRM:alerts@bankofthewest.com", "https://tinyurl.com/2e2e85bw"]
+False positives: ["FRM:alerts@bankofthewest.com"]
+False negatives: []
+Expected: ["lnkd.in/g7jb5b_7"]
+Extracted: []
+False positives: []
+False negatives: ["lnkd.in/g7jb5b_7"]
+Expected: ["eb4.app/dfd5982b"]
+Extracted: []
+False positives: []
+False negatives: ["eb4.app/dfd5982b"]
+Expected: ["oprahyes.com"]
+Extracted: []
+False positives: []
+False negatives: ["oprahyes.com"]
+Expected: ["supr.link/hrXyP"]
+Extracted: []
+False positives: []
+False negatives: ["supr.link/hrXyP"]
+Expected: ["m.eitdi.uspsdi.site"]
+Extracted: []
+False positives: []
+False negatives: ["m.eitdi.uspsdi.site"]
+Expected: ["unusa.id/4mx6"]
+Extracted: ["NTFLIX.ID", "unusa.id/4mx6"]
+False positives: ["NTFLIX.ID"]
+False negatives: []
+Expected: ["whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk"]
+Expected: ["whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f"]
+Expected: ["oprahstoday.com"]
+Extracted: ["FE745015|oprahstoday.com"]
+False positives: ["FE745015|oprahstoday.com"]
+False negatives: ["oprahstoday.com"]
+Expected: ["whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK"]
+Expected: ["whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl"]
+Expected: ["http://3260518391/co.php"]
+Extracted: []
+False positives: []
+False negatives: ["http://3260518391/co.php"]
+Expected: ["http://3260518168///i13.php"]
+Extracted: []
+False positives: []
+False negatives: ["http://3260518168///i13.php"]
+Expected: ["whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX"]
+Expected: ["whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys"]
+Expected: ["https://kirjaudu.latodesign.fi/free/main15/usa?=541996820"]
+Extracted: ["Amazon.com", "https://kirjaudu.latodesign.fi/free/main15/usa?=541996820"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["unusa.id/2u3l"]
+Extracted: ["NTLFIX.ID", "unusa.id/2u3l"]
+False positives: ["NTLFIX.ID"]
+False negatives: []
+Expected: ["Oprahsgiveaway.com"]
+Extracted: []
+False positives: []
+False negatives: ["Oprahsgiveaway.com"]
+Expected: ["tinyurl.com/Rauchk"]
+Extracted: []
+False positives: []
+False negatives: ["tinyurl.com/Rauchk"]
+Expected: ["unusa.id/csv8"]
+Extracted: ["NTLFIX.ID", "unusa.id/csv8"]
+False positives: ["NTLFIX.ID"]
+False negatives: []
+Expected: ["kxy.ps34.xyz/DfVPnmbxXR"]
+Extracted: []
+False positives: []
+False negatives: ["kxy.ps34.xyz/DfVPnmbxXR"]
+Expected: ["whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx"]
+Expected: ["sec1urd3-deprtmnt12.com/index.php?sy1t90"]
+Extracted: []
+False positives: []
+False negatives: ["sec1urd3-deprtmnt12.com/index.php?sy1t90"]
+Expected: ["wowgo.app.link/luAzIC"]
+Extracted: []
+False positives: []
+False negatives: ["wowgo.app.link/luAzIC"]
+Expected: ["ubavul.online/vT3LWrR"]
+Extracted: []
+False positives: []
+False negatives: ["ubavul.online/vT3LWrR"]
+Expected: ["forshot.online/CxJvD6M"]
+Extracted: []
+False positives: []
+False negatives: ["forshot.online/CxJvD6M"]
+Expected: ["iziroz.online/92N1ZWO"]
+Extracted: []
+False positives: []
+False negatives: ["iziroz.online/92N1ZWO"]
+Expected: ["setmade.online/4jdEbEK"]
+Extracted: []
+False positives: []
+False negatives: ["setmade.online/4jdEbEK"]
+Expected: ["liftfor.online/t3W6FsY"]
+Extracted: []
+False positives: []
+False negatives: ["liftfor.online/t3W6FsY"]
+Expected: ["https://app.givingli.com/open/app"]
+Extracted: ["https://app.givingli.com/open/app", "app.givingli.com/open/app"]
+False positives: ["app.givingli.com/open/app"]
+False negatives: []
+Expected: ["holdadorn.com/OK2ROKY"]
+Extracted: []
+False positives: []
+False negatives: ["holdadorn.com/OK2ROKY"]
+Expected: ["risu.io/fTVXM"]
+Extracted: []
+False positives: []
+False negatives: ["risu.io/fTVXM"]
+Expected: ["risu.io/B10Sz"]
+Extracted: []
+False positives: []
+False negatives: ["risu.io/B10Sz"]
+Expected: ["shrtco.de/nllx01"]
+Extracted: []
+False positives: []
+False negatives: ["shrtco.de/nllx01"]
+Expected: ["http://site.rdv360.com/free/main45/mail?=924514"]
+Extracted: ["Amazon.com", "http://site.rdv360.com/free/main45/mail?=924514"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["ak90.xyz/VHtCnf804F"]
+Extracted: []
+False positives: []
+False negatives: ["ak90.xyz/VHtCnf804F"]
+Expected: ["naturalcbdgummy.xyz/RKbHGkiTU9"]
+Extracted: []
+False positives: []
+False negatives: ["naturalcbdgummy.xyz/RKbHGkiTU9"]
+Expected: ["naturalcbdcoffee.xyz/1X0g3jAK5n"]
+Extracted: []
+False positives: []
+False negatives: ["naturalcbdcoffee.xyz/1X0g3jAK5n"]
+Expected: ["9qr.de/bvb2Bm"]
+Extracted: []
+False positives: []
+False negatives: ["9qr.de/bvb2Bm"]
+Expected: ["use.app.link/wf"]
+Extracted: []
+False positives: []
+False negatives: ["use.app.link/wf"]
+Expected: ["broadoblong.com/PXPRjLI"]
+Extracted: []
+False positives: []
+False negatives: ["broadoblong.com/PXPRjLI"]
+Expected: ["https://safe-eddprocess3527.duckdns.org/to"]
+Extracted: ["https://safe-eddprocess3527.duckdns.org/"]
+False positives: ["https://safe-eddprocess3527.duckdns.org/"]
+False negatives: ["https://safe-eddprocess3527.duckdns.org/to"]
+Expected: ["www.awqvfz.rip/16logt"]
+Extracted: []
+False positives: []
+False negatives: ["www.awqvfz.rip/16logt"]
+Expected: ["v41qle.jz4721.net"]
+Extracted: []
+False positives: []
+False negatives: ["v41qle.jz4721.net"]
+Expected: ["gpmkg0.online/Ym5Yb"]
+Extracted: []
+False positives: []
+False negatives: ["gpmkg0.online/Ym5Yb"]
+Expected: ["slp2.xyz/sPldg93jsOW7"]
+Extracted: []
+False positives: []
+False negatives: ["slp2.xyz/sPldg93jsOW7"]
+Expected: ["cbdnews2.best/bhUisK72aa"]
+Extracted: []
+False positives: []
+False negatives: ["cbdnews2.best/bhUisK72aa"]
+Expected: ["getcash.hellofunds.space"]
+Extracted: []
+False positives: []
+False negatives: ["getcash.hellofunds.space"]
+Expected: ["ju11n.xyz/hXwQ9T2DpP"]
+Extracted: []
+False positives: []
+False negatives: ["ju11n.xyz/hXwQ9T2DpP"]
+Expected: ["affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu"]
+Extracted: []
+False positives: []
+False negatives: ["affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu"]
+Expected: ["boasmsportal.online"]
+Extracted: []
+False positives: []
+False negatives: ["boasmsportal.online"]
+Expected: ["ledger.com.device.id.657377.a.p/vficton"]
+Extracted: []
+False positives: []
+False negatives: ["ledger.com.device.id.657377.a.p/vficton"]
+Expected: ["https://tinyurl.com/UBPVerify"]
+Extracted: ["https://tinyurl.com/UBPVerify", "https://online.unionbankph.com", "verify@kalapradarshini.com"]
+False positives: ["https://online.unionbankph.com", "verify@kalapradarshini.com"]
+False negatives: []
+Expected: ["https://bit.ly/3DUDsJi"]
+Extracted: ["telcel.com", "https://bit.ly/3DUDsJiA", "https://bit.ly/3DUDsJi"]
+False positives: ["https://bit.ly/3DUDsJiA", "telcel.com"]
+False negatives: []
+Expected: ["m.address.dfxwpnxh33ko.site"]
+Extracted: []
+False positives: []
+False negatives: ["m.address.dfxwpnxh33ko.site"]
+Expected: ["https://wa.me/8801909866268"]
+Extracted: ["https://wa.me/8801909866268", "wa.me"]
+False positives: ["wa.me"]
+False negatives: []
+Expected: ["uspkgos.homes/D4d5t6"]
+Extracted: []
+False positives: []
+False negatives: ["uspkgos.homes/D4d5t6"]
+Expected: ["hqwr.link/77Taj8F"]
+Extracted: []
+False positives: []
+False negatives: ["hqwr.link/77Taj8F"]
+Expected: ["usps.serviceid.online"]
+Extracted: []
+False positives: []
+False negatives: ["usps.serviceid.online"]
+Expected: ["https://irs.gov.safe-paying.com"]
+Extracted: []
+False positives: []
+False negatives: ["https://irs.gov.safe-paying.com"]
+Expected: ["https://t.ly/Ot6za"]
+Extracted: ["benefits.To", "https://t.ly/Ot6za"]
+False positives: ["benefits.To"]
+False negatives: []
+Expected: ["https://iepsantodomingosavio.edu.pe/metama"]
+Extracted: ["bvs2y.mk", "https://iepsantodomingosavio.edu.pe/metama"]
+False positives: ["bvs2y.mk"]
+False negatives: []
+Expected: ["sqanzq.-com/cb8183"]
+Extracted: []
+False positives: []
+False negatives: ["sqanzq.-com/cb8183"]
+Expected: []
+Extracted: ["gmail.com"]
+False positives: ["gmail.com"]
+False negatives: []
+Expected: []
+Extracted: ["draw@euromillionsaward.com"]
+False positives: ["draw@euromillionsaward.com"]
+False negatives: []
+Expected: []
+Extracted: ["106921878569@bolellilab.com"]
+False positives: ["106921878569@bolellilab.com"]
+False negatives: []
+
+==========================================================================================
+URLExtract
+==========================================================================================
+Total messages: 1049
+Expected URLs: 937
+Extracted URLs: 933
+True Positives: 865
+False Positives: 68
+False Negatives: 72
+Precision: 0.9271 (92.71%)
+Recall: 0.9232 (92.32%)
+F1 Score: 0.9251 (92.51%)
+Exact-match accuracy: 89.99%
+NEGATIVE MESSAGE EVALUATION
+Negative false-positive rate: 0.83%
+MULTI-URL EVALUATION
+Multi-URL messages: 7
+Exact-match accuracy: 100.00%
+Expected: ["https://wwj4w-fedex.us/jWXHwj?47965169(End)"]
+Extracted: ["d3x.Ne.ws", "https://wwj4w-fedex.us/jWXHwj?47965169(End)"]
+False positives: ["d3x.Ne.ws"]
+False negatives: []
+Expected: ["sexyjessie.us"]
+Extracted: []
+False positives: []
+False negatives: ["sexyjessie.us"]
+Expected: ["https://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN"]
+Extracted: ["nhttps://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN"]
+False positives: ["nhttps://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN"]
+False negatives: ["https://chat.whatsapp.com/F6Wo68CcSRq88C9LSdsGcN"]
+Message: Unusual Activity : We've suspend your Amazon account due to unusual activity. Login attempt blocked from : Mozilla Firefox 8.7 [168.254.81.174 - Turkey] Our system has suspend your Amazon account for security reasons. To unlock your Amazon account, please verify with link below: http://www.xprswebsite.com/free/userf111/redirf111/?=5826865 You need to take action within 2 days before account will be suspended. Regards, Amazon Teams
+Expected: ["http://www.xprswebsite.com/free/userf111/redirf111/?=5826865"]
+Extracted: ["168.254.81.174", "http://www.xprswebsite.com/free/userf111/redirf111/?=5826865"]
+Correct: ["http://www.xprswebsite.com/free/userf111/redirf111/?=5826865"]
+False positives: ["168.254.81.174"]
+False negatives: []
+Expected: ["boaeddprepaidservices.com"]
+Extracted: []
+False positives: []
+False negatives: ["boaeddprepaidservices.com"]
+Expected: ["GetaPrizeBrand.com"]
+Extracted: []
+False positives: []
+False negatives: ["GetaPrizeBrand.com"]
+Message: FRM:1B|UPS-ZOF05 SUBJ:www.pyr-upsi.website//isr1i2pF19389# MSG::KUO4alLsdi-a
+Expected: ["www.pyr-upsi.website//isr1i2pF19389"]
+Extracted: ["SUBJ:www.pyr-upsi.website//isr1i2pF19389#"]
+False positives: ["SUBJ:www.pyr-upsi.website//isr1i2pF19389#"]
+False negatives: ["www.pyr-upsi.website//isr1i2pF19389"]
+Expected: ["W3NGZ.COM/6blDog8jzc"]
+Extracted: ["la.st", "pa.id", "W3NGZ.COM/6blDog8jzc"]
+False positives: ["la.st", "pa.id"]
+False negatives: []
+Expected: ["uEZF2.Com/GDI2hthgG1"]
+Extracted: ["la.st", "he.re", "uEZF2.Com/GDI2hthgG1"]
+False positives: ["he.re", "la.st"]
+False negatives: []
+Expected: ["www.92wbj4jzupst.com//49epb8Rw17003#"]
+Extracted: ["SUBJ:www.92wbj4jzupst.com//49epb8Rw17003#"]
+False positives: ["SUBJ:www.92wbj4jzupst.com//49epb8Rw17003#"]
+False negatives: ["www.92wbj4jzupst.com//49epb8Rw17003#"]
+Expected: ["f4RSX.COM/8vxyyUpY4d"]
+Extracted: ["Septemb.er", "f4RSX.COM/8vxyyUpY4d"]
+False positives: ["Septemb.er"]
+False negatives: []
+Expected: ["AugustSurveys.com"]
+Extracted: []
+False positives: []
+False negatives: ["AugustSurveys.com"]
+Expected: ["nfcualert.site"]
+Extracted: ["52.203.18.141", "nfcualert.site"]
+False positives: ["52.203.18.141"]
+False negatives: []
+Expected: ["www.nibtt9-upse.us//vofxbnno224123#"]
+Extracted: ["SUBJ:www.nibtt9-upse.us//vofxbnno224123#"]
+False positives: ["SUBJ:www.nibtt9-upse.us//vofxbnno224123#"]
+False negatives: ["www.nibtt9-upse.us//vofxbnno224123#"]
+Expected: ["du9k3.com/rvirONcqBD"]
+Extracted: ["invo.ice", "du9k3.com/rvirONcqBD"]
+False positives: ["invo.ice"]
+False negatives: []
+Expected: ["http://www.xprswebsite.com/free/dev2/support?=7455071"]
+Extracted: ["84.111.233.111", "84.111.233.111", "http://www.xprswebsite.com/free/dev2/support?=7455071"]
+False positives: ["84.111.233.111"]
+False negatives: []
+Expected: ["https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f609593c985923dadb61fe"]
+Extracted: ["45.71.144.113", "https://wua.soundestlink.com/link/62ec0819e7239400160765f9/62ec07fec03d7d001dc835c5/62ec07eb316b48001c631e48?signature=9914fff38c28a734939ec6ad3c3f038680fa15f715f609593c985923dadb61fe"]
+False positives: ["45.71.144.113"]
+False negatives: []
+Expected: ["http://zglptv.com/no2hrZB"]
+Extracted: ["me...http://zglptv.com/no2hrZB"]
+False positives: ["me...http://zglptv.com/no2hrZB"]
+False negatives: ["http://zglptv.com/no2hrZB"]
+Expected: ["http://ypzvtd.com/OmwsYW8"]
+Extracted: ["back...http://ypzvtd.com/OmwsYW8"]
+False positives: ["back...http://ypzvtd.com/OmwsYW8"]
+False negatives: ["http://ypzvtd.com/OmwsYW8"]
+Expected: ["http://dtwxzf.com/003u52r"]
+Extracted: ["below...http://dtwxzf.com/003u52r"]
+False positives: ["below...http://dtwxzf.com/003u52r"]
+False negatives: ["http://dtwxzf.com/003u52r"]
+Expected: ["http://psjzzw.com/no2hgVq"]
+Extracted: ["think...http://psjzzw.com/no2hgVq"]
+False positives: ["think...http://psjzzw.com/no2hgVq"]
+False negatives: ["http://psjzzw.com/no2hgVq"]
+Expected: ["http://crglhy.com/3pzFoOA"]
+Extracted: ["me...http://crglhy.com/3pzFoOA"]
+False positives: ["me...http://crglhy.com/3pzFoOA"]
+False negatives: ["http://crglhy.com/3pzFoOA"]
+Expected: ["http://jryxlz.com/8xGFWJD"]
+Extracted: ["me...http://jryxlz.com/8xGFWJD"]
+False positives: ["me...http://jryxlz.com/8xGFWJD"]
+False negatives: ["http://jryxlz.com/8xGFWJD"]
+Expected: ["http://xtfpnp.com/Q2osg44"]
+Extracted: ["here...http://xtfpnp.com/Q2osg44"]
+False positives: ["here...http://xtfpnp.com/Q2osg44"]
+False negatives: ["http://xtfpnp.com/Q2osg44"]
+Expected: ["http://rfhy.ps.com/6vDF7Xx"]
+Extracted: ["me...http://rfhy.ps.com/6vDF7Xx"]
+False positives: ["me...http://rfhy.ps.com/6vDF7Xx"]
+False negatives: ["http://rfhy.ps.com/6vDF7Xx"]
+Expected: ["http://yrvdnd.com/OmwsQQJ"]
+Extracted: ["inbox...http://yrvdnd.com/OmwsQQJ"]
+False positives: ["inbox...http://yrvdnd.com/OmwsQQJ"]
+False negatives: ["http://yrvdnd.com/OmwsQQJ"]
+Expected: ["http://www.xprswebsite.com/free/usere444/redire444/?=3458455"]
+Extracted: ["85.123.144.235", "http://www.xprswebsite.com/free/usere444/redire444/?=3458455"]
+False positives: ["85.123.144.235"]
+False negatives: []
+Expected: ["https://a-use192.vev.site/redirecting/?=8651140"]
+Extracted: ["233.183.152.35", "https://a-use192.vev.site/redirecting/?=8651140"]
+False positives: ["233.183.152.35"]
+False negatives: []
+Expected: ["boaonlineverified.com"]
+Extracted: []
+False positives: []
+False negatives: ["boaonlineverified.com"]
+Expected: ["wlness21.com/3qOV"]
+Extracted: ["wlness21.com/3qOV", "apply.Help"]
+False positives: ["apply.Help"]
+False negatives: []
+Expected: ["Oprahstoday.com"]
+Extracted: []
+False positives: []
+False negatives: ["Oprahstoday.com"]
+Expected: ["www.OprahDeals.sbs"]
+Extracted: ["FRM:www.OprahDeals.sbs"]
+False positives: ["FRM:www.OprahDeals.sbs"]
+False negatives: ["www.OprahDeals.sbs"]
+Expected: ["www.Oprahs.diet"]
+Extracted: ["FRM:www.Oprahs.diet"]
+False positives: ["FRM:www.Oprahs.diet"]
+False negatives: ["www.Oprahs.diet"]
+Expected: ["https://l.ead.me/Amazon-Account-Verify-ID9517453"]
+Extracted: ["Amazon.com", "https://l.ead.me/Amazon-Account-Verify-ID9517453"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["https://lindsy352.preview.softr.app/?t=1659623895934"]
+Extracted: ["120.12.194.127", "120.12.194.127", "https://lindsy352.preview.softr.app/?t=1659623895934"]
+False positives: ["120.12.194.127"]
+False negatives: []
+Expected: ["http://usedps.com/go/Tracking/Q11U3"]
+Extracted: ["http://usedps.com/go/Tracking/Q11U3", "timely.Open"]
+False positives: ["timely.Open"]
+False negatives: []
+Expected: ["www.ClaimRefund.info"]
+Extracted: ["FRM:www.ClaimRefund.info"]
+False positives: ["FRM:www.ClaimRefund.info"]
+False negatives: ["www.ClaimRefund.info"]
+Expected: ["https://www.weblaunch.hu/free/main38/mail?=749000072"]
+Extracted: ["Amazon.com", "https://www.weblaunch.hu/free/main38/mail?=749000072"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["https://website.roomraccoon.com/free/help96/mail?=70352032"]
+Extracted: ["Amazon.com", "https://website.roomraccoon.com/free/help96/mail?=70352032"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=GOCVGBKOzmb0FmmQBgwddb"]
+Expected: ["oprahstoday.com/"]
+Extracted: []
+False positives: []
+False negatives: ["oprahstoday.com/"]
+Expected: ["www.xuwk4v-upsa.us//6qj9ihch18920#"]
+Extracted: ["SUBJ:www.xuwk4v-upsa.us//6qj9ihch18920#"]
+False positives: ["SUBJ:www.xuwk4v-upsa.us//6qj9ihch18920#"]
+False negatives: ["www.xuwk4v-upsa.us//6qj9ihch18920#"]
+Expected: ["www.CelebTMZ.buzz"]
+Extracted: ["FRM:www.CelebTMZ.buzz"]
+False positives: ["FRM:www.CelebTMZ.buzz"]
+False negatives: ["www.CelebTMZ.buzz"]
+Expected: ["whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=15Ro5nXJ3Eml36gE3JZk7Taf"]
+Expected: ["www.nlrhc5m-upsi.us//na76f5Cg48967#"]
+Extracted: ["SUBJ:www.nlrhc5m-upsi.us//na76f5Cg48967#"]
+False positives: ["SUBJ:www.nlrhc5m-upsi.us//na76f5Cg48967#"]
+False negatives: ["www.nlrhc5m-upsi.us//na76f5Cg48967#"]
+Expected: ["eb4.us/a4f64a26"]
+Extracted: ["173.49.213.22", "eb4.us/a4f64a26"]
+False positives: ["173.49.213.22"]
+False negatives: []
+Expected: ["lnkd.in/g7jb5b_7"]
+Extracted: []
+False positives: []
+False negatives: ["lnkd.in/g7jb5b_7"]
+Message: <Subject: Amazon MSG: 073444> We've locked your Amazon account due to unusual activity. New Login from : [2.202.98.120 - Albania] Browser: Mozilla Firefox To restore your account click link below: https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604 View all
+Expected: ["https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604"]
+Extracted: ["2.202.98.120", "https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604"]
+Correct: ["https://t.sidekickopen08.com/Ctc/ZW+23284/d2L62N04/Jks2-6q7W69sMD-61Z3n9Vdtpvg7LJvhMW5jSbD87kc71kW103fBL4gPLTCW3K91zv2ytvNsW1fx5Cd3Zqjk7W6FfBYc8IRJblW8XpKWs2sSQBW5nWF306GCrzmW5t4C4v5fQwXqW2K9qlp66PXLN24kyHb5t9MYW5nqwB51mh8SQW3Xb6jk7tX9bnW7kQV7k5-K0XtN4ZF-VJmKRFSN5wlqLPkwpBVW4F59Gr2CbBpMW62YzRH7mqGj8W3nchGr3Xq-YZVzV_dk43ys-Gf1pMH7604"]
+False positives: ["2.202.98.120"]
+False negatives: []
+Message: <Subject: BOfA Notification: 80168742> We've locked your Bank Of America Account due to unusual activity. New Login from : [254.27.40.179 - Zimbabwe ] Browser: UC Browser To restore your account click link below: https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04
+Expected: ["https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04"]
+Extracted: ["254.27.40.179", "https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04"]
+Correct: ["https://api.hubapi.com/Ctc/ZW+23284/d2L62N04/Jk82-6q7W5BW0B061Z3plW6qjYVj6jNbb9W75Vnln5G61ZvW1vhZtP53vtK-W8vnQN336nW6KW556BxQt7bXvSXW7bbhZ06Vfc7W4p1C3V6ILh0sN7wPGFJDs5RVW277m1-1vHbvXW2mS7Fj1q2cLYVCHGwQ40KIpqW515nb68m6kr2W1xmilR64Z56HW6hqvCf6MpBRmW2n9YNB8cLk0ZW461PgF8KdXJTf1tQhmP04"]
+False positives: ["254.27.40.179"]
+False negatives: []
+Expected: ["http://www.bizzapp.co.uk/free/apps51/service?=61513"]
+Extracted: ["192.39.165.36", "http://www.bizzapp.co.uk/free/apps51/service?=61513"]
+False positives: ["192.39.165.36"]
+False negatives: []
+Expected: ["theusaloanhunters.ai"]
+Extracted: []
+False positives: []
+False negatives: ["theusaloanhunters.ai"]
+Expected: ["oprahyes.com"]
+Extracted: []
+False positives: []
+False negatives: ["oprahyes.com"]
+Expected: ["groupm.è.to/wfELH?id=2f57943"]
+Extracted: []
+False positives: []
+False negatives: ["groupm.è.to/wfELH?id=2f57943"]
+Expected: ["http://winner@3117711444/tpi23?id=2f57943"]
+Extracted: []
+False positives: []
+False negatives: ["http://winner@3117711444/tpi23?id=2f57943"]
+Expected: ["supr.link/hrXyP"]
+Extracted: []
+False positives: []
+False negatives: ["supr.link/hrXyP"]
+Expected: ["http://www.usinps.com/go/Tracking/D18P4"]
+Extracted: ["http://www.usinps.com/go/Tracking/D18P4", "timely.Open"]
+False positives: ["timely.Open"]
+False negatives: []
+Expected: ["whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=FefWD5h8rsd5u4qlcZlelk"]
+Expected: ["whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=BjRONw5G6rTFovXUNQ799f"]
+Expected: ["whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=Jhg4JbfHxgplRPfeSxakwK"]
+Expected: ["whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/join/?code=KitRluT3zBxDiLCOMxnDsN&nkdc-qafokl"]
+Expected: ["http://3260518391/co.php"]
+Extracted: []
+False positives: []
+False negatives: ["http://3260518391/co.php"]
+Expected: ["http://3260518168///i13.php"]
+Extracted: []
+False positives: []
+False negatives: ["http://3260518168///i13.php"]
+Expected: ["whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=BB18Umbcmbp3v5H6pu9igX"]
+Expected: ["whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=Du6Jp7K4UmH8f7pi1rGeys"]
+Expected: ["https://kirjaudu.latodesign.fi/free/main15/usa?=541996820"]
+Extracted: ["Amazon.com", "https://kirjaudu.latodesign.fi/free/main15/usa?=541996820"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["unusa.id/2u3l"]
+Extracted: []
+False positives: []
+False negatives: ["unusa.id/2u3l"]
+Expected: ["loweringpriest.com/9jEIG8y"]
+Extracted: ["loweringpriest.com/9jEIG8y."]
+False positives: ["loweringpriest.com/9jEIG8y."]
+False negatives: ["loweringpriest.com/9jEIG8y"]
+Expected: ["Oprahsgiveaway.com"]
+Extracted: []
+False positives: []
+False negatives: ["Oprahsgiveaway.com"]
+Expected: ["tinyurl.com/Rauchk"]
+Extracted: []
+False positives: []
+False negatives: ["tinyurl.com/Rauchk"]
+Expected: ["unusa.id/csv8"]
+Extracted: []
+False positives: []
+False negatives: ["unusa.id/csv8"]
+Expected: ["http://xn--80aaahorunoimsf3p.xn-p1ai/authcus/"]
+Extracted: []
+False positives: []
+False negatives: ["http://xn--80aaahorunoimsf3p.xn-p1ai/authcus/"]
+Expected: ["whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx"]
+Extracted: []
+False positives: []
+False negatives: ["whatsapp://chat/?code=KGGDbfgVo337hX6umWORvx"]
+Expected: ["sec1urd3-deprtmnt12.com/index.php?sy1t90"]
+Extracted: []
+False positives: []
+False negatives: ["sec1urd3-deprtmnt12.com/index.php?sy1t90"]
+Expected: ["https://app.givingli.com/open/app"]
+Extracted: ["https://app.givingli.com/open/app", "app.givingli.com/open/app"]
+False positives: ["app.givingli.com/open/app"]
+False negatives: []
+Expected: ["holdadorn.com/OK2ROKY"]
+Extracted: []
+False positives: []
+False negatives: ["holdadorn.com/OK2ROKY"]
+Expected: ["risu.io/fTVXM"]
+Extracted: ["today.Click"]
+False positives: ["today.Click"]
+False negatives: ["risu.io/fTVXM"]
+Expected: ["risu.io/B10Sz"]
+Extracted: []
+False positives: []
+False negatives: ["risu.io/B10Sz"]
+Expected: ["shrtco.de/nllx01"]
+Extracted: ["today.Click"]
+False positives: ["today.Click"]
+False negatives: ["shrtco.de/nllx01"]
+Expected: ["//unusa.id/9rua"]
+Extracted: ["unusa.id/9rua"]
+False positives: ["unusa.id/9rua"]
+False negatives: ["//unusa.id/9rua"]
+Expected: ["//onx.la/00cfc"]
+Extracted: ["onx.la/00cfc"]
+False positives: ["onx.la/00cfc"]
+False negatives: ["//onx.la/00cfc"]
+Expected: ["2ax.com/K0gU1"]
+Extracted: []
+False positives: []
+False negatives: ["2ax.com/K0gU1"]
+Expected: ["819dOl.bolejug.us/?ID-7SFBF4"]
+Extracted: ["819dOl.bolejug.us/?ID-7SFBF4)"]
+False positives: ["819dOl.bolejug.us/?ID-7SFBF4)"]
+False negatives: ["819dOl.bolejug.us/?ID-7SFBF4"]
+Expected: ["http://site.rdv360.com/free/main45/mail?=924514"]
+Extracted: ["Amazon.com", "http://site.rdv360.com/free/main45/mail?=924514"]
+False positives: ["Amazon.com"]
+False negatives: []
+Expected: ["broadoblong.com/PXPRjLI"]
+Extracted: []
+False positives: []
+False negatives: ["broadoblong.com/PXPRjLI"]
+Expected: ["https://safe-eddprocess3527.duckdns.org/to"]
+Extracted: ["https://safe-eddprocess3527.duckdns.org/"]
+False positives: ["https://safe-eddprocess3527.duckdns.org/"]
+False negatives: ["https://safe-eddprocess3527.duckdns.org/to"]
+Expected: ["http://www.uuusps.com/X13B6W"]
+Extracted: ["http://www.uuusps.com/X13B6W", "timely.Open"]
+False positives: ["timely.Open"]
+False negatives: []
+Expected: ["v41qle.jz4721.net"]
+Extracted: []
+False positives: []
+False negatives: ["v41qle.jz4721.net"]
+Expected: ["https://cashrequestonline.com/?cguid=eae2fef9-2d38-4ae3-bec4-e4084991f38d"]
+Extracted: []
+False positives: []
+False negatives: ["https://cashrequestonline.com/?cguid=eae2fef9-2d38-4ae3-bec4-e4084991f38d"]
+Expected: ["getcash.hellofunds.space"]
+Extracted: []
+False positives: []
+False negatives: ["getcash.hellofunds.space"]
+Expected: ["affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu"]
+Extracted: ["https://Isto.me/n29v1?emfafu"]
+False positives: ["https://Isto.me/n29v1?emfafu"]
+False negatives: ["affiliation.software/agrieuro/c47604-98571?url=https://Isto.me/n29v1?emfafu"]
+Expected: ["ledger.com.device.id.657377.a.p/vficton"]
+Extracted: []
+False positives: []
+False negatives: ["ledger.com.device.id.657377.a.p/vficton"]
+Expected: ["https://tinyurl.com/UBPVerify"]
+Extracted: ["https://tinyurl.com/UBPVerify", "https://online.unionbankph.com"]
+False positives: ["https://online.unionbankph.com"]
+False negatives: []
+Expected: ["https://bit.ly/3DUDsJi"]
+Extracted: ["telcel.com", "https://bit.ly/3DUDsJiA", "https://bit.ly/3DUDsJi"]
+False positives: ["https://bit.ly/3DUDsJiA", "telcel.com"]
+False negatives: []
+Expected: ["https://chat.whatsapp.com/FH4euuc6Usj3Jryg1zGOQs"]
+Extracted: ["join.https://chat.whatsapp.com/FH4euuc6Usj3Jryg1zGOQs"]
+False positives: ["join.https://chat.whatsapp.com/FH4euuc6Usj3Jryg1zGOQs"]
+False negatives: ["https://chat.whatsapp.com/FH4euuc6Usj3Jryg1zGOQs"]
+Expected: ["https://wa.me/8801909866268"]
+Extracted: ["https://wa.me/8801909866268", "wa.me"]
+False positives: ["wa.me"]
+False negatives: []
+Expected: ["//sl.ut.ac.id/1spp"]
+Extracted: ["sl.ut.ac.id/1spp"]
+False positives: ["sl.ut.ac.id/1spp"]
+False negatives: ["//sl.ut.ac.id/1spp"]
+Expected: ["//sl.ut.ac.id/1spp"]
+Extracted: ["sl.ut.ac.id/1spp"]
+False positives: ["sl.ut.ac.id/1spp"]
+False negatives: ["//sl.ut.ac.id/1spp"]
+Expected: ["//sl.ut.ac.id/1spp"]
+Extracted: ["sl.ut.ac.id/1spp"]
+False positives: ["sl.ut.ac.id/1spp"]
+False negatives: ["//sl.ut.ac.id/1spp"]
+Expected: ["https://irs.gov.safe-paying.com"]
+Extracted: ["nhttps://irs.gov.safe-paying.com"]
+False positives: ["nhttps://irs.gov.safe-paying.com"]
+False negatives: ["https://irs.gov.safe-paying.com"]
+Expected: ["https://t.ly/Ot6za"]
+Extracted: ["benefits.To", "https://t.ly/Ot6za"]
+False positives: ["benefits.To"]
+False negatives: []
+Expected: ["frische-lieferung-de.com"]
+Extracted: ["D.post", "frische-lieferung-de.com"]
+False positives: ["D.post"]
+False negatives: []
+Expected: ["https://institutohaquira.ed"]
+Extracted: []
+False positives: []
+False negatives: ["https://institutohaquira.ed"]
+Expected: ["https://www.upotps.com/go/Tracking/G01U6"]
+Extracted: ["https://www.upotps.com/go/Tracking/G01U6", "timely.Open"]
+False positives: ["timely.Open"]
+False negatives: []
+Expected: ["sqanzq.-com/cb8183"]
+Extracted: []
+False positives: []
+False negatives: ["sqanzq.-com/cb8183"]
+Expected: []
+Extracted: ["gmail.com"]
+False positives: ["gmail.com"]
+False negatives: []
+
+==========================================================================================
+Linkify-it + Email Routing
+==========================================================================================
+mailto: matches routed to email candidates
+Total messages: 1049
+Expected URLs: 937
+Extracted URLs: 885
+Email candidates extracted: 4
+Messages with email candidates: 4
+True Positives: 861
+False Positives: 24
+False Negatives: 76
+Precision: 0.9729 (97.29%)
+Recall: 0.9189 (91.89%)
+F1 Score: 0.9451 (94.51%)
+Exact-match accuracy: 90.94%
+NEGATIVE MESSAGE METRICS
+Messages without expected URLs: 120
+Negative messages with extracted URLs: 1
+Negative false-positive rate: 0.83%
+MULTI-URL METRICS
+Messages with multiple expected URLs: 7
+Multi-URL exact-match accuracy: 100.00%
+Total URL false positives: 24
+Total URL false negatives: 76
+
+==========================================================================================
+Linkify-it + IANA TLDs
+==========================================================================================
+mailto: matches routed to email candidates
+Total messages: 1049
+Expected URLs: 937
+Extracted URLs: 925
+Email candidates extracted: 4
+Messages with email candidates: 4
+True Positives: 892
+False Positives: 33
+False Negatives: 45
+Precision: 0.9643 (96.43%)
+Recall: 0.9520 (95.20%)
+F1 Score: 0.9581 (95.81%)
+Exact-match accuracy: 93.23%
+NEGATIVE MESSAGE METRICS
+Messages without expected URLs: 120
+Negative messages with extracted URLs: 1
+Negative false-positive rate: 0.83%
+MULTI-URL METRICS
+Messages with multiple expected URLs: 7
+Multi-URL exact-match accuracy: 100.00%
+Total URL false positives: 33
+Total URL false negatives: 45

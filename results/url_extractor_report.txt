@@ -3246,7 +3246,7 @@ MESSAGE:
   Your hardware wallet has been deactivated. Due to the new KYC regulations, you are required to pass vficton: ledger.com.device.id.657377.a.p/vficton
 
 EXPECTED URLS:
-    - ledger.com.device.id
+    - ledger.com.device.id.657377.a.p/vficton
 
 EXTRACTED URLS:
     - ledger.com.dev
@@ -3258,7 +3258,7 @@ FALSE POSITIVES (WRONG EXTRACTIONS):
     - ledger.com.dev
 
 FALSE NEGATIVES (MISSED URLS):
-    - ledger.com.device.id
+    - ledger.com.device.id.657377.a.p/vficton
 
 ------------------------------------------------------------------------------------------
 Sample ID : SMISH-0720
